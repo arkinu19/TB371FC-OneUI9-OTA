@@ -1,8 +1,18 @@
 {
-  "latest_version_code": 8,
-  "latest_version_name": "R7.1",
+  "latest_version_code": 9,
+  "latest_version_name": "R7.2",
   "release_date": "2026-12-09",
   "releases": [
+    {
+      "version_code": 9,
+      "version_name": "R7.2",
+      "release_date": "2026-12-09",
+      "file_name": "TB371FC_OneUI9.0_R7.2_OTA.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/download/v9/TB371FC_OneUI9.0_R7.2_OTA.zip",
+      "sha256": "daee6e713c1328095f8cc93b368a538f86233a89d06d04eaae4638731fa06697",
+      "size_bytes": 38150061,
+      "changelog": "• OTA 업데이트 저장소 선택 기능 추가 (공식 저장소 / 테스트 저장소 / 기타 수동 입력, FotaAgent v1.12)\n• 공식·테스트 저장소 모두 GitHub API 즉시 조회 지원 (캐시 지연 우회)\n• 기존 R7.1 전체 기능 포함 (정품 키보드 네이티브 트랙패드 브릿지, 정품 키보드 우측 Alt 한영 전환, 펜 앱 v1.14, HD 얼굴 인식, 재부팅 BT 페어링 유지, BTP-131 완충 탈착 복구, 온라인 OTA 자동 알림·버그 리포트, 배경화면·색온도·USB MTP)"
+    },
     {
       "version_code": 8,
       "version_name": "R7.1",
