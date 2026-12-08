@@ -9,9 +9,9 @@
       "release_date": "2026-12-08",
       "file_name": "TB371FC_R6_OTA_Hotfix_v4.zip",
       "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/download/v4/TB371FC_R6_OTA_Hotfix_v4.zip",
-      "sha256": "5485ffdbdd33356cade9a4a9219e00ee67dce4162c1d63485b7ad18bf574f1b9",
-      "size_bytes": 37026134,
-      "changelog": "• One UI 9.0 네이티브 HD 얼굴 인식 (실시간 컬러 프리뷰, 4방향 회전, 2배 줌, ISP 얼굴 검출)\n• 재부팅 시 블루투스 페어링 유지 (ISehVaultKeeper V1 영구 저장)\n• OTT/유튜브/로컬 영상 5초 간격 멈춤 해결 (SoundTrigger 오디오 HAL 크래시 차단)\n• 펜 버튼 지우개 고정 버그 수정 + 펜 오버레이 UI v1.4 (플로팅 애니메이션 & 메뉴 토글)\n• USB 파일전송(MTP) 1클릭 연결 및 사용자 기기명 표시\n• 설정 → 소프트웨어 업데이트 온라인 OTA (별도 앱 없음, 자동 다운로드·SHA-256 검증·버전 관리)\n• 기존 v3 기능 전체 포함 (배경화면, 편안하게 화면 보기, 한영키, 펜 C타입)"
+      "sha256": "0ac0eb263daf7e3ce3dbf2ab612ec4e89b5b66a6816be7b4a4c18738d41fc553",
+      "size_bytes": 37884448,
+      "changelog": "• One UI 9.0 순정 설정 → 소프트웨어 업데이트 온라인 OTA 내장 (원본 One UI 9.0 오로라 UI, SHA-256 무결성 검증, 원클릭 재부팅 설치, 버전 선택 및 순정 롤백)\n• One UI 9.0 네이티브 HD 얼굴 인식 (실시간 컬러 프리뷰, 4방향 회전, 2배 줌, ISP 얼굴 검출)\n• 재부팅 시 블루투스 페어링 유지 (ISehVaultKeeper V1 영구 저장)\n• 펜 버튼 지우개 고정 버그 수정 + 펜 오버레이 UI v1.4 (플로팅 애니메이션 & 메뉴 토글)\n• USB 파일전송(MTP) 1클릭 연결 및 사용자 기기명 표시\n• 기존 v3 기능 전체 포함 (배경화면, 편안하게 화면 보기, 한영키, 펜 C타입)"
     }
   ]
 }
