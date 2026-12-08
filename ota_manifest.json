@@ -1,8 +1,18 @@
 {
-  "latest_version_code": 6,
-  "latest_version_name": "R6-Hotfix-v6",
+  "latest_version_code": 8,
+  "latest_version_name": "R7.1",
   "release_date": "2026-12-09",
   "releases": [
+    {
+      "version_code": 8,
+      "version_name": "R7.1",
+      "release_date": "2026-12-09",
+      "file_name": "TB371FC_OneUI9.0_R7.1_OTA.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/download/v8/TB371FC_OneUI9.0_R7.1_OTA.zip",
+      "sha256": "417718ef1abad8b2fafdb26593ff991dcbb1d700214cf0f5e72db0d4e81596f7",
+      "size_bytes": 38148457,
+      "changelog": "• 레노버 정품 키보드 트랙패드 네이티브 TOUCHPAD 브릿지 추가 (커서·탭 클릭·우클릭·2/3손가락 제스처 지원)\n• 레노버 정품 키보드 우측 Alt 한영 전환 수정 (Vendor_17ef_Product_6175.kl)\n• 펜 전용 앱 v1.14 포함 (펜 사용 중일 때만 플로팅 메뉴 표시, 알림바 끔 상태 포그라운드 크래시 수정)\n• 기존 R6~R7 전체 기능 포함 (HD 얼굴 인식, 재부팅 BT 페어링 유지, BTP-131 완충 탈착 복구, 설정 스타일러스 펜 통합, 온라인 OTA 자동 알림·버그 리포트, 배경화면·색온도·USB MTP)"
+    },
     {
       "version_code": 6,
       "version_name": "R6-Hotfix-v6",
