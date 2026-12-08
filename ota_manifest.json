@@ -1,0 +1,17 @@
+{
+  "latest_version_code": 4,
+  "latest_version_name": "R6-Hotfix-v4",
+  "release_date": "2026-12-08",
+  "releases": [
+    {
+      "version_code": 4,
+      "version_name": "R6-Hotfix-v4",
+      "release_date": "2026-12-08",
+      "file_name": "TB371FC_R6_OTA_Hotfix_v4.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/download/v4/TB371FC_R6_OTA_Hotfix_v4.zip",
+      "sha256": "1a49c8aa320b74c4ece9735bd78d01738d10eae5588518f22962c1776deabe88",
+      "size_bytes": 37040184,
+      "changelog": "• One UI 9.0 네이티브 HD 얼굴 인식 (실시간 컬러 프리뷰, 4방향 회전, 2배 줌, ISP 얼굴 검출)\n• 재부팅 시 블루투스 페어링 유지 (ISehVaultKeeper V1 영구 저장)\n• OTT/유튜브/로컬 영상 5초 간격 멈춤 해결 (SoundTrigger 오디오 HAL 크래시 차단)\n• 펜 버튼 지우개 고정 버그 수정 + 펜 오버레이 UI v1.4 (플로팅 애니메이션 & 메뉴 토글)\n• USB 파일전송(MTP) 1클릭 연결 및 사용자 기기명 표시\n• 설정 → 소프트웨어 업데이트 온라인 OTA & 버전 관리 연동\n• 기존 v3 기능 전체 포함 (배경화면, 편안하게 화면 보기, 한영키, 펜 C타입)"
+    }
+  ]
+}
