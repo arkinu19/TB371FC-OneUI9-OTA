@@ -9,9 +9,9 @@
       "release_date": "2026-12-09",
       "file_name": "TB371FC_R6_OTA_Hotfix_v6.zip",
       "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/download/v6/TB371FC_R6_OTA_Hotfix_v6.zip",
-      "sha256": "c2523969980aa4567187eaaebaec6f0779d576fe51d19eb7f5fa7ef3fc432899",
-      "size_bytes": 37843003,
-      "changelog": "• 재부팅 시 블루투스 페어링 목록 유지 최종 수정 (xgsi-face-hal v11 ISehVaultKeeper::read 길이 반환 수정)\n• 순정 키보드 터치패드 마우스 포인터 수정 (Vendor_17ef_Product_6175.idc)\n• BTP-131 후면 충전 탈착 시 펜 먹통 자동 복구 워치독 및 CTN730 충전 상태 연동 (xgsi-display-color)\n• 펜 상태 앱 v1.5 (플로팅 구슬 OFF에서도 상단 연결·충전 배너 안정 표시, 앱 조작 시 GATT 끊김 제거)\n• 온라인 OTA 자동 확인 주기 설정 및 새 버전 상단 알림 추가 (기본 1시간 / 10분·30분·1시간·3시간·6시간·12시간·끄기)\n• 기존 v1~v5 전체 기능 포함 (One UI 9.0 오로라 OTA, HD 얼굴 인식, USB MTP, 배경화면, 한영키, 펜 C타입)"
+      "sha256": "f1d4497ad64bdcff7299157de633d7fe8d80d654d2434233e3f18a7e6e5ca9f4",
+      "size_bytes": 37850985,
+      "changelog": "• 재부팅 시 블루투스 페어링 목록 유지 최종 수정 (xgsi-face-hal v11 ISehVaultKeeper::read 길이 반환 수정)\n• 순정 키보드 터치패드 마우스 포인터 수정 (Vendor_17ef_Product_6175.idc)\n• BTP-131 후면 충전 탈착(77%/100% 완충 포함) 펜 먹통 자동 복구 워치독 및 CTN730 충전 상태 연동 (xgsi-display-color)\n• 펜 상태 앱 v1.5 (플로팅 구슬 OFF에서도 상단 연결·충전 배너 안정 표시, 앱 조작 시 GATT 끊김 제거)\n• 온라인 OTA 자동 확인 주기 설정(기본 1시간 / 10분~12시간) 및 새 버전 상단 알림 추가 (FotaAgent v1.7)\n• 소프트웨어 업데이트 화면에 원클릭 버그 리포트(전체 시스템·커널 로그 ZIP + 증상 전송) 버튼 추가\n• 기존 v1~v5 전체 기능 포함 (One UI 9.0 오로라 OTA, HD 얼굴 인식, USB MTP, 배경화면, 한영키, 펜 C타입)"
     },
     {
       "version_code": 5,
