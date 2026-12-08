@@ -1,8 +1,18 @@
 {
-  "latest_version_code": 4,
-  "latest_version_name": "R6-Hotfix-v4",
+  "latest_version_code": 5,
+  "latest_version_name": "R6-Hotfix-v5",
   "release_date": "2026-12-08",
   "releases": [
+    {
+      "version_code": 5,
+      "version_name": "R6-Hotfix-v5",
+      "release_date": "2026-12-08",
+      "file_name": "TB371FC_R6_OTA_Hotfix_v5.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/download/v5/TB371FC_R6_OTA_Hotfix_v5.zip",
+      "sha256": "d2a7b35d993d87c1083820f49d8784529dbc51d05ce68d66de55ff1de25fca7f",
+      "size_bytes": 37895821,
+      "changelog": "• 재부팅 시 블루투스 페어링 유지 근본 해결 (libvkmanager.so VaultKeeperManager::getInstance 복원 + ISehVaultKeeper V1 영구 저장)\n• 소프트웨어 업데이트 설치 화면 패치 내용 즉시 표시 및 버전 기록(current_version.json) 자동 저장 수정\n• 기존 v4 전체 기능 포함 (원본 One UI 9.0 오로라 온라인 OTA, 네이티브 HD 얼굴 인식, 펜 지우개 고정 수정 & 오버레이 UI v1.4, USB MTP 1클릭, 배경화면, 한영키, 펜 C타입)"
+    },
     {
       "version_code": 4,
       "version_name": "R6-Hotfix-v4",
