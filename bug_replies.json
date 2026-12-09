@@ -6,9 +6,16 @@
       "status": "답변 완료"
     },
     "261209-UHYE": {
-      "reply": "44459999",
-      "replied_at": "2026-12-09 15:17",
-      "status": "수정 예정"
+      "reply": "aaaaaaaaaaaaaa",
+      "replied_at": "2026-12-09 15:19:04",
+      "status": "수정 예정",
+      "history": [
+        {
+          "reply": "aaaaaaaaaaaaaa",
+          "replied_at": "2026-12-09 15:19:04",
+          "status": "수정 예정"
+        }
+      ]
     }
   }
 }
