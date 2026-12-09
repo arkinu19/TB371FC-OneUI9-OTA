@@ -6,8 +6,8 @@
       "status": "답변 완료"
     },
     "261209-UHYE": {
-      "reply": "dddddddddddddddddddddddd",
-      "replied_at": "2026-12-09 15:19:33",
+      "reply": "eeeeeeeeeeeeeeee",
+      "replied_at": "2026-12-09 15:19:38",
       "status": "수정 예정",
       "history": [
         {
@@ -28,6 +28,11 @@
         {
           "reply": "dddddddddddddddddddddddd",
           "replied_at": "2026-12-09 15:19:33",
+          "status": "수정 예정"
+        },
+        {
+          "reply": "eeeeeeeeeeeeeeee",
+          "replied_at": "2026-12-09 15:19:38",
           "status": "수정 예정"
         }
       ]
