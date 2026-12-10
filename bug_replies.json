@@ -280,9 +280,9 @@
       ]
     },
     "261210-W5RE": {
-      "reply": "Hi, the firmware you linked appears to be for the TB320FC model. May I ask why you’d like to install the Google Play security update?",
+      "reply": "May I ask why you’d like to install the Google Play security update?",
       "image_url": "",
-      "replied_at": "2026-12-11 05:52:53",
+      "replied_at": "2026-12-11 06:19:48",
       "status": "답변 완료",
       "history": [
         {
@@ -290,9 +290,15 @@
           "replied_at": "2026-12-11 05:52:53",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "May I ask why you’d like to install the Google Play security update?",
+          "replied_at": "2026-12-11 06:19:48",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-11 05:52:53"
+  "updated_at": "2026-12-11 06:19:48"
 }
