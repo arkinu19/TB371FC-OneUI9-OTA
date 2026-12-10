@@ -1,8 +1,18 @@
 {
-  "latest_version_code": 12,
-  "latest_version_name": "R7.5",
-  "release_date": "2026-12-09",
+  "latest_version_code": 14,
+  "latest_version_name": "R7.6",
+  "release_date": "2026-12-11",
   "releases": [
+    {
+      "version_code": 14,
+      "version_name": "R7.6",
+      "release_date": "2026-12-11",
+      "file_name": "TB371FC_OneUI9.0_R7.6_OTA.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/download/v14/TB371FC_OneUI9.0_R7.6_OTA.zip",
+      "sha256": "1ec87664644a58be2d27922b210786bb59354d886a55d65203f718d1f8facd1d",
+      "size_bytes": 70945129,
+      "changelog": "[안내 사항]\n\n- R7.5가 설치된 실기기에서 R7.6 OTA 적용과 재부팅을 확인했습니다.\n- 업데이트 후에도 배경화면이 검게 변하면, 사용한 배경 이름과 홈·잠금화면 중 어느 쪽에서 발생했는지 버그 리포트에 적어 주세요.\n- Hey Google 음성 호출과 USB-C 허브의 마우스·HDMI 출력 문제는 아직 해결되지 않았습니다.\n\n---\n\n[TB371FC One UI 9.0 R7.6 업데이트]\n\n1. **재부팅 후 일부 그래픽 배경화면이 검게 표시되는 문제 수정**\n   - 농구 테마에서 증상을 재현하고, 재부팅 후 홈 화면과 잠금화면 모두 정상 표시되는 것을 확인했습니다.\n\n2. **영상·음악 재생 중 약 3초마다 끊기는 문제 수정**\n   - Hey Google 음성 모델 로드에 실패했을 때 오디오 서비스가 반복 재시작하던 문제를 수정했습니다.\n\n3. **삼성노트 ‘손가락으로 그리기’ 메뉴 활성화**\n   - 삼성노트에서 손가락 그리기를 켜거나 끌 수 있습니다.\n\n4. **소프트웨어 업데이트 및 버그 리포트 알림 개선**\n   - 새 OTA를 알리는 Firebase 푸시를 추가했습니다. OTA와 버그 리포트 답변 알림에 갤럭시 기본 알림음인 Spaceline을 적용했습니다.\n   - Discord 답변 푸시를 받으면 문의 채팅에 바로 표시됩니다. 한글 `ㅌ`·`ㅊ` 입력 중 커서가 풀리던 문제도 수정했습니다.\n\n5. **버그 리포트에 펜 진단 추가**\n   - 펜 탈착, 필기 입력, 버튼 누름과 뗌을 30초 동안 기록합니다. 시스템 로그를 첨부하면 `pen-events.txt`가 ZIP에 포함됩니다.\n   - BTP-131을 떼었을 때 필기가 끊기는 분은 펜 진단을 시작한 뒤 펜을 떼고 삼성노트에 써 본 다음, 시스템 로그를 첨부해 제보해 주세요.\n\n6. **Quick Share 테스트 변경 정리**\n   - 테스트판에 추가했던 임시 Wi-Fi Direct 라우팅을 제거했습니다. Fold7에서 AdGuard를 끈 상태로 파일 수신을 확인했습니다."
+    },
     {
       "version_code": 12,
       "version_name": "R7.5",
