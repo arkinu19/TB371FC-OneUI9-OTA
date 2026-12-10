@@ -189,6 +189,18 @@
           "image_url": ""
         }
       ]
+    },
+    "261210-BKZT": {
+      "reply": "Google Play system updates (Mainline/APEX updates) are not supported on this One UI port/GSI environment and are not required for normal daily use. During reboot, apexd rolls back the staged APEX update because the device runs a ported system image on a Lenovo vendor/kernel base. All regular app updates via Google Play Store and ROM/system fixes via our built-in Software Update (OTA) will continue to work normally, so you can safely ignore the Google Play system update prompt.",
+      "replied_at": "2026-12-10 20:35:22",
+      "status": "답변 완료",
+      "history": [
+        {
+          "reply": "Google Play system updates (Mainline/APEX updates) are not supported on this One UI port/GSI environment and are not required for normal daily use. During reboot, apexd rolls back the staged APEX update because the device runs a ported system image on a Lenovo vendor/kernel base. All regular app updates via Google Play Store and ROM/system fixes via our built-in Software Update (OTA) will continue to work normally, so you can safely ignore the Google Play system update prompt.",
+          "replied_at": "2026-12-10 20:35:22",
+          "status": "답변 완료"
+        }
+      ]
     }
   },
   "updated_at": "2026-12-11 03:04:53"
