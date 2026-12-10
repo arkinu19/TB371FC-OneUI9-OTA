@@ -143,8 +143,8 @@
     "261211-Y22L": {
       "reply": "tt",
       "image_url": "",
-      "replied_at": "2026-12-11 02:53:17",
-      "status": "답변 완료",
+      "replied_at": "2026-12-11 03:04:53",
+      "status": "closed",
       "history": [
         {
           "reply": "test",
@@ -191,5 +191,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-11 02:53:17"
+  "updated_at": "2026-12-11 03:04:53"
 }
