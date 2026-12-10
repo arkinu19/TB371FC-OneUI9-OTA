@@ -141,9 +141,9 @@
       ]
     },
     "261211-Y22L": {
-      "reply": "tt",
-      "image_url": "",
-      "replied_at": "2026-12-11 02:52:24",
+      "reply": "(사진 첨부)",
+      "image_url": "https://cdn.discordapp.com/attachments/1580641763889123461/1580643449890148392/2026-06-15_082351.png?ex=6b1c386d&is=6b1ae6ed&hm=dff7713b58a10b06ddda9b18f6c471caf5196d6b3fd6e446643f423219f4f664&",
+      "replied_at": "2026-12-11 02:52:46",
       "status": "답변 완료",
       "history": [
         {
@@ -175,9 +175,15 @@
           "replied_at": "2026-12-11 02:52:24",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "",
+          "replied_at": "2026-12-11 02:52:46",
+          "status": "답변 완료",
+          "image_url": "https://cdn.discordapp.com/attachments/1580641763889123461/1580643449890148392/2026-06-15_082351.png?ex=6b1c386d&is=6b1ae6ed&hm=dff7713b58a10b06ddda9b18f6c471caf5196d6b3fd6e446643f423219f4f664&"
         }
       ]
     }
   },
-  "updated_at": "2026-12-11 02:52:24"
+  "updated_at": "2026-12-11 02:52:46"
 }
