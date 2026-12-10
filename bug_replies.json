@@ -298,7 +298,21 @@
           "image_url": ""
         }
       ]
+    },
+    "261211-QAVX": {
+      "reply": "Codex 앱 푸시 테스트입니다.",
+      "image_url": "",
+      "replied_at": "2026-12-11 07:17:57",
+      "status": "답변 완료",
+      "history": [
+        {
+          "reply": "Codex 앱 푸시 테스트입니다.",
+          "replied_at": "2026-12-11 07:17:57",
+          "status": "답변 완료",
+          "image_url": ""
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-11 06:19:48"
+  "updated_at": "2026-12-11 07:17:57"
 }
