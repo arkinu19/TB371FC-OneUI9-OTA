@@ -141,9 +141,9 @@
       ]
     },
     "261211-Y22L": {
-      "reply": "test",
+      "reply": "tt",
       "image_url": "",
-      "replied_at": "2026-12-11 02:51:43",
+      "replied_at": "2026-12-11 02:52:24",
       "status": "답변 완료",
       "history": [
         {
@@ -169,9 +169,15 @@
           "replied_at": "2026-12-11 02:51:43",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "tt",
+          "replied_at": "2026-12-11 02:52:24",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-11 02:51:43"
+  "updated_at": "2026-12-11 02:52:24"
 }
