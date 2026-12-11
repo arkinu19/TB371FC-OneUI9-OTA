@@ -282,8 +282,8 @@
     "261210-W5RE": {
       "reply": "Thanks for sharing the ROM. It helped us identify and fix the issue with Google Play system updates. We plan to include the fix in the next patch.",
       "image_url": "",
-      "replied_at": "2026-12-11 15:23:59",
-      "status": "답변 완료",
+      "replied_at": "2026-12-12 03:21:10",
+      "status": "closed",
       "history": [
         {
           "reply": "Hi, the firmware you linked appears to be for the TB320FC model. May I ask why you’d like to install the Google Play security update?",
@@ -934,5 +934,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12 02:39:18"
+  "updated_at": "2026-12-12 03:21:10"
 }
