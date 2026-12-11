@@ -858,9 +858,9 @@
       ]
     },
     "261212-XJKK": {
-      "reply": "ㅍㅍ",
-      "image_url": "",
-      "replied_at": "2026-12-12 01:14:37",
+      "reply": "(사진 첨부)",
+      "image_url": "https://cdn.discordapp.com/attachments/1580981028372349030/1580981202326782043/2026-06-05_035852.png?ex=6b1d72fb&is=6b1c217b&hm=2c7b75c51f001711554016ad2bd8aba946dc2b3747d2a19757e7744c26cd56ba&",
+      "replied_at": "2026-12-12 01:14:52",
       "status": "답변 완료",
       "history": [
         {
@@ -868,9 +868,15 @@
           "replied_at": "2026-12-12 01:14:37",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "",
+          "replied_at": "2026-12-12 01:14:52",
+          "status": "답변 완료",
+          "image_url": "https://cdn.discordapp.com/attachments/1580981028372349030/1580981202326782043/2026-06-05_035852.png?ex=6b1d72fb&is=6b1c217b&hm=2c7b75c51f001711554016ad2bd8aba946dc2b3747d2a19757e7744c26cd56ba&"
         }
       ]
     }
   },
-  "updated_at": "2026-12-12 01:14:37"
+  "updated_at": "2026-12-12 01:14:52"
 }
