@@ -470,9 +470,9 @@
       ]
     },
     "261211-SB22": {
-      "reply": "고생하셨습니다 분석하고 말씀드릴게여",
+      "reply": "OTA App Remote Pen Diagnostics (Manual Test)",
       "image_url": "",
-      "replied_at": "2026-12-11 14:25:59",
+      "replied_at": "2026-12-11 14:48:11",
       "status": "답변 완료",
       "history": [
         {
@@ -678,9 +678,15 @@
           "replied_at": "2026-12-11 14:25:59",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "OTA App Remote Pen Diagnostics (Manual Test)",
+          "replied_at": "2026-12-11 14:48:11",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-11 14:48:06"
+  "updated_at": "2026-12-11 14:48:11"
 }
