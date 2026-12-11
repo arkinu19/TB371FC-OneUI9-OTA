@@ -440,9 +440,9 @@
       ]
     },
     "261211-SB22": {
-      "reply": "테스트 저장소 → 버전 선택 설치 → Pen Companion 100% Floating Menu (Manual Test) 테스트 부탁합니당",
+      "reply": "네 100퍼에서 테스트 해주세요",
       "image_url": "",
-      "replied_at": "2026-12-11 12:56:44",
+      "replied_at": "2026-12-11 13:01:08",
       "status": "답변 완료",
       "history": [
         {
@@ -528,9 +528,15 @@
           "replied_at": "2026-12-11 12:56:44",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "네 100퍼에서 테스트 해주세요",
+          "replied_at": "2026-12-11 13:01:08",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-11 12:58:45"
+  "updated_at": "2026-12-11 13:01:08"
 }
