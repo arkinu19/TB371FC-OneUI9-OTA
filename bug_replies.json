@@ -446,9 +446,9 @@
       ]
     },
     "261211-SB22": {
-      "reply": "OTA App Bluetooth Log Sharing · One UI (Manual Test)",
+      "reply": "고생하셨습니다 분석하고 말씀드릴게여",
       "image_url": "",
-      "replied_at": "2026-12-11 14:16:33",
+      "replied_at": "2026-12-11 14:25:59",
       "status": "답변 완료",
       "history": [
         {
@@ -648,9 +648,15 @@
           "replied_at": "2026-12-11 14:16:33",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "고생하셨습니다 분석하고 말씀드릴게여",
+          "replied_at": "2026-12-11 14:25:59",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-11 14:16:33"
+  "updated_at": "2026-12-11 14:25:59"
 }
