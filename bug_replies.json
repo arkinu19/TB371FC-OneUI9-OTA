@@ -280,9 +280,9 @@
       ]
     },
     "261210-W5RE": {
-      "reply": "May I ask why you’d like to install the Google Play security update?",
+      "reply": "Thanks for sharing the ROM. It helped us identify and fix the issue with Google Play system updates. We plan to include the fix in the next patch.",
       "image_url": "",
-      "replied_at": "2026-12-11 06:19:48",
+      "replied_at": "2026-12-11 15:23:59",
       "status": "답변 완료",
       "history": [
         {
@@ -294,6 +294,12 @@
         {
           "reply": "May I ask why you’d like to install the Google Play security update?",
           "replied_at": "2026-12-11 06:19:48",
+          "status": "답변 완료",
+          "image_url": ""
+        },
+        {
+          "reply": "Thanks for sharing the ROM. It helped us identify and fix the issue with Google Play system updates. We plan to include the fix in the next patch.",
+          "replied_at": "2026-12-11 15:23:59",
           "status": "답변 완료",
           "image_url": ""
         }
@@ -718,5 +724,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-11 15:20:52"
+  "updated_at": "2026-12-11 15:23:59"
 }
