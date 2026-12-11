@@ -506,9 +506,9 @@
       ]
     },
     "261211-SB22": {
-      "reply": "플로팅 메뉴에 있는데.. 순정이랑 아예 다릅니다",
+      "reply": "R8 SB22 · 612B Pen Buttons (Manual Test) 테스트 저장소에 있습니다",
       "image_url": "",
-      "replied_at": "2026-12-11 17:56:39",
+      "replied_at": "2026-12-11 18:14:01",
       "status": "답변 완료",
       "history": [
         {
@@ -780,9 +780,15 @@
           "replied_at": "2026-12-11 17:56:39",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "R8 SB22 · 612B Pen Buttons (Manual Test) 테스트 저장소에 있습니다",
+          "replied_at": "2026-12-11 18:14:01",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-11 17:56:39"
+  "updated_at": "2026-12-11 18:14:01"
 }
