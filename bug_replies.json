@@ -470,9 +470,9 @@
       ]
     },
     "261211-SB22": {
-      "reply": "Pen Companion ZUI + Remote Buttons (Manual Test)",
+      "reply": "설치하시고 설정 - 스타일러스 펜 메뉴에서 ZUI펜 동작 옵션 바꿔가면서 테스트 해주세요",
       "image_url": "",
-      "replied_at": "2026-12-11 15:17:47",
+      "replied_at": "2026-12-11 15:18:14",
       "status": "답변 완료",
       "history": [
         {
@@ -702,9 +702,15 @@
           "replied_at": "2026-12-11 15:17:47",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "설치하시고 설정 - 스타일러스 펜 메뉴에서 ZUI펜 동작 옵션 바꿔가면서 테스트 해주세요",
+          "replied_at": "2026-12-11 15:18:14",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-11 15:17:47"
+  "updated_at": "2026-12-11 15:18:14"
 }
