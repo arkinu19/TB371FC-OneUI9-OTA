@@ -856,7 +856,21 @@
           "image_url": ""
         }
       ]
+    },
+    "261212-XJKK": {
+      "reply": "ㅍㅍ",
+      "image_url": "",
+      "replied_at": "2026-12-12 01:14:37",
+      "status": "답변 완료",
+      "history": [
+        {
+          "reply": "ㅍㅍ",
+          "replied_at": "2026-12-12 01:14:37",
+          "status": "답변 완료",
+          "image_url": ""
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-11 22:27:46"
+  "updated_at": "2026-12-12 01:14:37"
 }
