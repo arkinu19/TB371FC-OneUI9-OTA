@@ -506,9 +506,9 @@
       ]
     },
     "261211-SB22": {
-      "reply": "R8 SB22 · 612B Pen Buttons (Preserve Input, Manual Test)",
+      "reply": "테스트 해보세용",
       "image_url": "",
-      "replied_at": "2026-12-11 19:24:24",
+      "replied_at": "2026-12-11 19:24:33",
       "status": "답변 완료",
       "history": [
         {
@@ -798,6 +798,12 @@
           "replied_at": "2026-12-11 19:24:24",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "테스트 해보세용",
+          "replied_at": "2026-12-11 19:24:33",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     },
@@ -816,5 +822,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-11 19:24:24"
+  "updated_at": "2026-12-11 19:24:33"
 }
