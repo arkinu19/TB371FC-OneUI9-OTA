@@ -446,9 +446,9 @@
       ]
     },
     "261211-SB22": {
-      "reply": "네 패치 올라왔습니다",
+      "reply": "OTA App Bluetooth Log Sharing · One UI (Manual Test)",
       "image_url": "",
-      "replied_at": "2026-12-11 14:16:07",
+      "replied_at": "2026-12-11 14:16:33",
       "status": "답변 완료",
       "history": [
         {
@@ -642,9 +642,15 @@
           "replied_at": "2026-12-11 14:16:07",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "OTA App Bluetooth Log Sharing · One UI (Manual Test)",
+          "replied_at": "2026-12-11 14:16:33",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-11 14:16:07"
+  "updated_at": "2026-12-11 14:16:33"
 }
