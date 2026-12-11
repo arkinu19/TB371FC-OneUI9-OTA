@@ -814,9 +814,9 @@
       ]
     },
     "261211-DBYD": {
-      "reply": "확인을 위해서 폴드7 갤럭시 스토어에서 디오딕트4 사전 검색했는데 안나오네요. 수동으로 apk 파일 설치 시 스토어와 연결 실패로 꺼집니다. 정확하게 사용환경을 말씀해 주세요",
-      "image_url": "",
-      "replied_at": "2026-12-11 20:22:40",
+      "reply": "제 폰에서는 찾을수가 없네요.. 제공해 주신 링크도 안됩니다",
+      "image_url": "https://cdn.discordapp.com/attachments/1580858600975503480/1580910538425106543/Screenshot_20261211_203326_Galaxy_Store.jpg?ex=6b1d312c&is=6b1bdfac&hm=0caa3a2726e623359b4b7b2cb871514e5f32f0282f194f9ee431dbf7d1d5f6f4&",
+      "replied_at": "2026-12-11 20:34:05",
       "status": "답변 완료",
       "history": [
         {
@@ -830,9 +830,15 @@
           "replied_at": "2026-12-11 20:22:40",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "제 폰에서는 찾을수가 없네요.. 제공해 주신 링크도 안됩니다",
+          "replied_at": "2026-12-11 20:34:05",
+          "status": "답변 완료",
+          "image_url": "https://cdn.discordapp.com/attachments/1580858600975503480/1580910538425106543/Screenshot_20261211_203326_Galaxy_Store.jpg?ex=6b1d312c&is=6b1bdfac&hm=0caa3a2726e623359b4b7b2cb871514e5f32f0282f194f9ee431dbf7d1d5f6f4&"
         }
       ]
     }
   },
-  "updated_at": "2026-12-11 20:22:40"
+  "updated_at": "2026-12-11 20:34:05"
 }
