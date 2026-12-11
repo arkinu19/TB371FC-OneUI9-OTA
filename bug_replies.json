@@ -506,9 +506,9 @@
       ]
     },
     "261211-SB22": {
-      "reply": "정식 저장소에서 R8로 롤백하세요",
+      "reply": "R8 SB22 · 612B Pen Buttons (Preserve Input, Manual Test)",
       "image_url": "",
-      "replied_at": "2026-12-11 18:20:23",
+      "replied_at": "2026-12-11 19:24:24",
       "status": "답변 완료",
       "history": [
         {
@@ -792,6 +792,12 @@
           "replied_at": "2026-12-11 18:20:23",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "R8 SB22 · 612B Pen Buttons (Preserve Input, Manual Test)",
+          "replied_at": "2026-12-11 19:24:24",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     },
@@ -810,5 +816,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-11 19:03:46"
+  "updated_at": "2026-12-11 19:24:24"
 }
