@@ -470,9 +470,9 @@
       ]
     },
     "261211-SB22": {
-      "reply": "구현될것같네요",
+      "reply": "Pen Companion ZUI + Remote Buttons (Manual Test)",
       "image_url": "",
-      "replied_at": "2026-12-11 15:02:28",
+      "replied_at": "2026-12-11 15:17:47",
       "status": "답변 완료",
       "history": [
         {
@@ -696,9 +696,15 @@
           "replied_at": "2026-12-11 15:02:28",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "Pen Companion ZUI + Remote Buttons (Manual Test)",
+          "replied_at": "2026-12-11 15:17:47",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-11 15:02:28"
+  "updated_at": "2026-12-11 15:17:47"
 }
