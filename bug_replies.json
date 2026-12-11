@@ -372,9 +372,9 @@
       ]
     },
     "261211-DMEE": {
-      "reply": "OTA App Remote Pen Diagnostics (Manual Test)",
+      "reply": "패치하시고 기존 버그리포트 화면으로 돌아오셔서 \n펜 진단 -> 원격 버튼 진단\n버튼 1~3회 테스트 다시 하신다음 전송 부탁드려요",
       "image_url": "",
-      "replied_at": "2026-12-11 14:40:31",
+      "replied_at": "2026-12-11 14:41:15",
       "status": "답변 완료",
       "history": [
         {
@@ -446,6 +446,12 @@
         {
           "reply": "OTA App Remote Pen Diagnostics (Manual Test)",
           "replied_at": "2026-12-11 14:40:31",
+          "status": "답변 완료",
+          "image_url": ""
+        },
+        {
+          "reply": "패치하시고 기존 버그리포트 화면으로 돌아오셔서 \n펜 진단 -> 원격 버튼 진단\n버튼 1~3회 테스트 다시 하신다음 전송 부탁드려요",
+          "replied_at": "2026-12-11 14:41:15",
           "status": "답변 완료",
           "image_url": ""
         }
@@ -664,5 +670,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-11 14:40:31"
+  "updated_at": "2026-12-11 14:41:15"
 }
