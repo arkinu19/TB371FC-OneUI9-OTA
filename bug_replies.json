@@ -372,9 +372,9 @@
       ]
     },
     "261211-DMEE": {
-      "reply": "네 알겠습니다 알려드릴게요 !",
+      "reply": "OTA App Remote Pen Diagnostics (Manual Test)",
       "image_url": "",
-      "replied_at": "2026-12-11 12:58:45",
+      "replied_at": "2026-12-11 14:40:31",
       "status": "답변 완료",
       "history": [
         {
@@ -440,6 +440,12 @@
         {
           "reply": "네 알겠습니다 알려드릴게요 !",
           "replied_at": "2026-12-11 12:58:45",
+          "status": "답변 완료",
+          "image_url": ""
+        },
+        {
+          "reply": "OTA App Remote Pen Diagnostics (Manual Test)",
+          "replied_at": "2026-12-11 14:40:31",
           "status": "답변 완료",
           "image_url": ""
         }
@@ -658,5 +664,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-11 14:25:59"
+  "updated_at": "2026-12-11 14:40:31"
 }
