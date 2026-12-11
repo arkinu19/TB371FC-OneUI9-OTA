@@ -826,9 +826,9 @@
       ]
     },
     "261211-DBYD": {
-      "reply": "제 폰에서는 찾을수가 없네요.. 제공해 주신 링크도 안됩니다",
-      "image_url": "https://cdn.discordapp.com/attachments/1580858600975503480/1580910538425106543/Screenshot_20261211_203326_Galaxy_Store.jpg?ex=6b1d312c&is=6b1bdfac&hm=0caa3a2726e623359b4b7b2cb871514e5f32f0282f194f9ee431dbf7d1d5f6f4&",
-      "replied_at": "2026-12-11 20:34:05",
+      "reply": "네 샤오신에서는 검색 설치 되고 팅김 확인했는데, 잘 작동되는 기기 로그도 필요해서 폴드7에서 검색하니 안나옵니다",
+      "image_url": "",
+      "replied_at": "2026-12-11 20:44:28",
       "status": "답변 완료",
       "history": [
         {
@@ -848,9 +848,15 @@
           "replied_at": "2026-12-11 20:34:05",
           "status": "답변 완료",
           "image_url": "https://cdn.discordapp.com/attachments/1580858600975503480/1580910538425106543/Screenshot_20261211_203326_Galaxy_Store.jpg?ex=6b1d312c&is=6b1bdfac&hm=0caa3a2726e623359b4b7b2cb871514e5f32f0282f194f9ee431dbf7d1d5f6f4&"
+        },
+        {
+          "reply": "네 샤오신에서는 검색 설치 되고 팅김 확인했는데, 잘 작동되는 기기 로그도 필요해서 폴드7에서 검색하니 안나옵니다",
+          "replied_at": "2026-12-11 20:44:28",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-11 20:35:25"
+  "updated_at": "2026-12-11 20:44:28"
 }
