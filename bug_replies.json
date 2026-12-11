@@ -506,9 +506,9 @@
       ]
     },
     "261211-SB22": {
-      "reply": "R8 SB22 · 612B Pen Buttons (Manual Test) 테스트 저장소에 있습니다",
+      "reply": "정식 저장소에서 R8로 롤백하세요",
       "image_url": "",
-      "replied_at": "2026-12-11 18:14:01",
+      "replied_at": "2026-12-11 18:20:23",
       "status": "답변 완료",
       "history": [
         {
@@ -786,9 +786,15 @@
           "replied_at": "2026-12-11 18:14:01",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "정식 저장소에서 R8로 롤백하세요",
+          "replied_at": "2026-12-11 18:20:23",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-11 18:14:01"
+  "updated_at": "2026-12-11 18:20:23"
 }
