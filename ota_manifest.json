@@ -1,8 +1,27 @@
 {
-  "latest_version_code": 20,
-  "latest_version_name": "R8",
-  "release_date": "2026-12-11",
+  "latest_version_code": 21,
+  "latest_version_name": "R8.1",
+  "release_date": "2026-12-12",
   "releases": [
+    {
+      "version_code": 21,
+      "version_name": "R8.1",
+      "release_date": "2026-12-12",
+      "file_name": "TB371FC_OneUI9.0_R8.1_v21_OTA.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/download/v21/TB371FC_OneUI9.0_R8.1_v21_OTA.zip",
+      "sha256": "a8d83bdf62a9e999ff5b0774dafbae06c3297c7b59d21ff16b4ee7d1b43f0562",
+      "size_bytes": 73014374,
+      "changelog": "[R8.1 · TB371FC One UI 9.0 업데이트]\n\n안내 사항\n\n- 기기 진단 결과는 ‘전송’을 누르기 전에는 업로드되지 않습니다.\n\n업데이트 내용\n\n1. 가로 모드에서 제스처 바를 길게 눌러 서클 투 서치를 실행할 때 터치 인식 위치가 어긋나던 문제를 수정했습니다.\n2. 버그 리포트의 기기 진단 기능을 강화했습니다.\n3. 문의 화면과 전송 정보에 실제 설치된 OTA 버전이 표시되도록 수정했습니다.",
+      "changelog_i18n": {
+        "ko": "[R8.1 · TB371FC One UI 9.0 업데이트]\n\n안내 사항\n\n- 기기 진단 결과는 ‘전송’을 누르기 전에는 업로드되지 않습니다.\n- !!!! 레노버 펜 대여 해주실 분을 찾습니다. 버그 리포트 기능으로 말씀 부탁드립니다 !!!!\n\n업데이트 내용\n\n1. 가로 모드에서 제스처 바를 길게 눌러 서클 투 서치를 실행할 때 터치 인식 위치가 어긋나던 문제를 수정했습니다.\n2. 버그 리포트의 기기 진단 기능을 강화했습니다.\n3. 문의 화면과 전송 정보에 실제 설치된 OTA 버전이 표시되도록 수정했습니다.",
+        "en": "[R8.1 · TB371FC One UI 9.0 update]\n\nNotes\n\n- Device diagnostics aren’t uploaded until you tap “Send.”\n\nWhat’s new\n\n1. Fixed an offset in the touch area used to launch Circle to Search by holding the gesture bar in landscape.\n2. Improved device diagnostics in Bug Report.\n3. The bug report screen and submitted report details now show the installed OTA version.",
+        "ja": "[R8.1 · TB371FC One UI 9.0 アップデート]\n\nお知らせ\n\n- 端末の診断結果は「送信」を押すまでアップロードされません。\n\n更新内容\n\n1. 横画面でジェスチャーバーを長押しして「かこって検索」を起動する際、タッチ判定の位置がずれる問題を修正しました。\n2. バグレポートの端末診断機能を改善しました。\n3. 問い合わせ画面と送信内容に、実際にインストールされている OTA バージョンを表示するようにしました。",
+        "zh-CN": "[R8.1 · TB371FC One UI 9.0 更新]\n\n说明\n\n- 设备诊断结果仅在点击“发送”后才会上传。\n\n更新内容\n\n1. 修复了横屏时长按手势导航条启动“圈定即搜”时，触控识别区域偏移的问题。\n2. 改进了错误报告中的设备诊断功能。\n3. 问题反馈界面和提交的报告现在会显示实际安装的 OTA 版本。",
+        "zh-TW": "[R8.1 · TB371FC One UI 9.0 更新]\n\n說明\n\n- 裝置診斷結果只有在點選「傳送」後才會上傳。\n\n更新內容\n\n1. 修正橫向模式下長按手勢導覽列啟動「畫圈搜尋」時，觸控感應範圍偏移的問題。\n2. 改善錯誤回報中的裝置診斷功能。\n3. 回報畫面和送出的回報現在會顯示實際安裝的 OTA 版本。",
+        "vi": "[R8.1 · Bản cập nhật TB371FC One UI 9.0]\n\nLưu ý\n\n- Kết quả chẩn đoán thiết bị chỉ được tải lên sau khi bạn nhấn “Gửi”.\n\nNội dung cập nhật\n\n1. Đã sửa lỗi lệch vùng nhận thao tác khi nhấn giữ thanh điều hướng cử chỉ để mở tính năng Khoanh tròn để tìm kiếm ở chế độ ngang.\n2. Cải thiện tính năng chẩn đoán thiết bị trong mục Báo cáo lỗi.\n3. Màn hình báo cáo lỗi và báo cáo đã gửi nay hiển thị phiên bản OTA đang được cài đặt.",
+        "ru": "[R8.1 · Обновление TB371FC One UI 9.0]\n\nПримечания\n\n- Результаты диагностики устройства загружаются только после нажатия кнопки «Отправить».\n\nЧто нового\n\n1. Исправлено смещение области нажатия при запуске функции «Обвести и найти» длительным нажатием на панель жестов в альбомной ориентации.\n2. Улучшена диагностика устройства в разделе «Отчёт об ошибке».\n3. В окне отчёта об ошибке и в отправленном отчёте теперь указана установленная версия OTA."
+      }
+    },
     {
       "version_code": 20,
       "version_name": "R8",
