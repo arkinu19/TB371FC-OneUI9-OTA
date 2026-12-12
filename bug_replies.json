@@ -954,8 +954,8 @@
     "261212-MV5N": {
       "reply": "Cảm ơn bạn đã xác nhận! Nếu gặp bất kỳ vấn đề nào khác, vui lòng gửi yêu cầu hỗ trợ mới nhé!",
       "image_url": "",
-      "replied_at": "2026-12-12 18:03:34",
-      "status": "답변 완료",
+      "replied_at": "2026-12-12 18:03:40",
+      "status": "closed",
       "history": [
         {
           "reply": "Đây là vấn đề liên quan đến việc xác minh ứng dụng của Google Play. Hiện tại, nếu bạn muốn sử dụng Notein bình thường, bạn cần sử dụng ROM gốc của Lenovo.",
@@ -992,5 +992,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12 18:03:34"
+  "updated_at": "2026-12-12 18:03:40"
 }
