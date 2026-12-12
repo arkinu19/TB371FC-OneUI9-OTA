@@ -952,9 +952,9 @@
       ]
     },
     "261212-MV5N": {
-      "reply": "Đây là vấn đề liên quan đến việc xác minh ứng dụng của Google Play. Hiện tại, nếu bạn muốn sử dụng Notein bình thường, bạn cần sử dụng ROM gốc của Lenovo.",
+      "reply": "morphe = https://morphe.software/\n\nnotein patch source = https://morphe-patches.software/?app=com.orion.notein.global\n\n\nBạn hãy tải ứng dụng Morphe, sau đó thêm nguồn patch từ liên kết tôi đã gửi và thử patch ứng dụng Notein.\n\nVui lòng phản hồi lại cho tôi xem ứng dụng có hoạt động bình thường sau khi patch hay không. Cảm ơn bạn!",
       "image_url": "",
-      "replied_at": "2026-12-12 17:47:05",
+      "replied_at": "2026-12-12 17:51:00",
       "status": "답변 완료",
       "history": [
         {
@@ -962,9 +962,15 @@
           "replied_at": "2026-12-12 17:47:05",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "morphe = https://morphe.software/\n\nnotein patch source = https://morphe-patches.software/?app=com.orion.notein.global\n\n\nBạn hãy tải ứng dụng Morphe, sau đó thêm nguồn patch từ liên kết tôi đã gửi và thử patch ứng dụng Notein.\n\nVui lòng phản hồi lại cho tôi xem ứng dụng có hoạt động bình thường sau khi patch hay không. Cảm ơn bạn!",
+          "replied_at": "2026-12-12 17:51:00",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-12 17:47:05"
+  "updated_at": "2026-12-12 17:51:00"
 }
