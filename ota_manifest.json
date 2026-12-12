@@ -1,8 +1,28 @@
 {
-  "latest_version_code": 21,
-  "latest_version_name": "R8.1",
+  "latest_version_code": 22,
+  "latest_version_name": "R8.2",
   "release_date": "2026-12-12",
   "releases": [
+    {
+      "version_code": 22,
+      "version_name": "R8.2",
+      "release_date": "2026-12-12",
+      "file_name": "TB371FC_OneUI9.0_R8.2_v22_OTA.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/download/v22/TB371FC_OneUI9.0_R8.2_v22_OTA.zip",
+      "sha256": "8c1b2fbba4cea9e4d8348020015edf572020ed61ef0d612fc07c7f98fbe3db6f",
+      "size_bytes": 73059488,
+      "changelog": "[R8.2 · TB371FC One UI 9.0 update]\n\nNotes\n\n- Device diagnostics aren’t uploaded until you tap “Send.”\n\nWhat’s new\n\n1. Improved device diagnostics in Bug Report. You can record diagnostic activity for up to three minutes without including sensitive information.\n2. Adjusted the spacing between diagnostic buttons in the new report form. The pen diagnostics menu now opens right above its button.\n3. If a reply to an existing report fails with error 403, the app suggests trying again with a new report.\n4. You can check patch status in the app. Official references for comparison start with R8.2.",
+      "changelog_i18n": {
+        "ko": "[R8.2 · TB371FC One UI 9.0 업데이트]\n\n안내 사항\n\n- 기기 진단 결과는 ‘전송’을 누르기 전에는 업로드되지 않습니다.\n\n업데이트 내용\n\n1. 버그 리포트의 기기 진단을 개선했습니다. 민감정보를 제외하고 최대 3분 동안 기록할 수 있습니다.\n2. 새 문의의 진단 버튼 간격을 정리하고, 펜 진단 메뉴를 버튼 바로 위에 표시합니다.\n3. 기존 문의의 답장이 403으로 실패하면 새 문의로 다시 시도하도록 안내합니다.\n4. 앱에서 패치 상태를 확인할 수 있습니다. 공식 비교 기준은 R8.2부터 제공됩니다.",
+        "en": "[R8.2 · TB371FC One UI 9.0 update]\n\nNotes\n\n- Device diagnostics aren’t uploaded until you tap “Send.”\n\nWhat’s new\n\n1. Improved device diagnostics in Bug Report. You can record diagnostic activity for up to three minutes without including sensitive information.\n2. Adjusted the spacing between diagnostic buttons in the new report form. The pen diagnostics menu now opens right above its button.\n3. If a reply to an existing report fails with error 403, the app suggests trying again with a new report.\n4. You can check patch status in the app. Official references for comparison start with R8.2.",
+        "ja": "[R8.2 · TB371FC One UI 9.0 アップデート]\n\nお知らせ\n\n- 端末の診断結果は「送信」を押すまでアップロードされません。\n\n更新内容\n\n1. バグレポートの端末診断機能を改善しました。機密情報を除外して、最大3分間の診断記録を取得できます。\n2. 新しいお問い合わせ画面の診断ボタンの間隔を調整し、ペン診断メニューをボタンのすぐ上に表示するようにしました。\n3. 既存のお問い合わせへの返信がエラー403で失敗した場合、新しいお問い合わせから再度お試しいただくよう案内します。\n4. アプリ内でパッチの適用状況を確認できるようになりました。公式の比較基準はR8.2以降で利用できます。",
+        "zh-CN": "[R8.2 · TB371FC One UI 9.0 更新]\n\n说明\n\n- 设备诊断结果仅在点击“发送”后才会上传。\n\n更新内容\n\n1. 改进了错误报告中的设备诊断功能。最多可记录 3 分钟，且不包含敏感信息。\n2. 调整了新建问题反馈页面中诊断按钮的间距，触控笔诊断菜单现在会显示在按钮正上方。\n3. 回复已有问题反馈时，如果遇到 403 错误，应用会提示新建问题反馈后再试。\n4. 现在可在应用内查看补丁状态。官方比对基准从 R8.2 开始提供。",
+        "zh-TW": "[R8.2 · TB371FC One UI 9.0 更新]\n\n說明\n\n- 裝置診斷結果只有在點選「傳送」後才會上傳。\n\n更新內容\n\n1. 改善錯誤回報中的裝置診斷功能。最多可記錄 3 分鐘，且不包含敏感資訊。\n2. 調整了新增回報頁面的診斷按鈕間距，觸控筆診斷選單現在會顯示在按鈕正上方。\n3. 回覆現有回報時若發生 403 錯誤，應用程式會提示新增回報後再試一次。\n4. 現在可在應用程式內查看修補狀態。官方比對基準自 R8.2 起提供。",
+        "vi": "[R8.2 · Bản cập nhật TB371FC One UI 9.0]\n\nLưu ý\n\n- Kết quả chẩn đoán thiết bị chỉ được tải lên sau khi bạn nhấn “Gửi”.\n\nNội dung cập nhật\n\n1. Cải thiện tính năng chẩn đoán thiết bị trong mục Báo cáo lỗi. Có thể ghi tối đa 3 phút mà không lưu thông tin nhạy cảm.\n2. Điều chỉnh khoảng cách giữa các nút chẩn đoán trong biểu mẫu báo cáo mới. Menu chẩn đoán bút hiện mở ngay phía trên nút.\n3. Nếu việc trả lời một báo cáo hiện có gặp lỗi 403, ứng dụng sẽ đề nghị tạo báo cáo mới rồi thử lại.\n4. Có thể kiểm tra trạng thái bản vá ngay trong ứng dụng. Chuẩn so sánh chính thức có từ R8.2.",
+        "ru": "[R8.2 · Обновление TB371FC One UI 9.0]\n\nПримечание\n\n- Результаты диагностики устройства загружаются только после нажатия кнопки «Отправить».\n\nЧто нового\n\n1. Улучшена диагностика устройства в разделе «Отчёт об ошибке». Можно вести запись до трёх минут без сохранения конфиденциальных данных.\n2. Изменены отступы между кнопками диагностики в новом обращении. Меню диагностики стилуса теперь открывается прямо над кнопкой.\n3. Если ответ в существующем обращении не отправляется из-за ошибки 403, приложение предложит создать новое обращение и повторить попытку.\n4. Состояние патчей можно проверить в приложении. Официальные эталоны для сравнения доступны начиная с R8.2."
+      },
+      "patch_catalog_sha256": "3921d32b51a7df3eee24bb242d30c6016ab0078fa892f99049b2e8625e7be4e0"
+    },
     {
       "version_code": 21,
       "version_name": "R8.1",
