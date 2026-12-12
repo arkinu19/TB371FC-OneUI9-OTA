@@ -950,7 +950,21 @@
           "image_url": ""
         }
       ]
+    },
+    "261212-MV5N": {
+      "reply": "Đây là vấn đề liên quan đến việc xác minh ứng dụng của Google Play. Hiện tại, nếu bạn muốn sử dụng Notein bình thường, bạn cần sử dụng ROM gốc của Lenovo.",
+      "image_url": "",
+      "replied_at": "2026-12-12 17:47:05",
+      "status": "답변 완료",
+      "history": [
+        {
+          "reply": "Đây là vấn đề liên quan đến việc xác minh ứng dụng của Google Play. Hiện tại, nếu bạn muốn sử dụng Notein bình thường, bạn cần sử dụng ROM gốc của Lenovo.",
+          "replied_at": "2026-12-12 17:47:05",
+          "status": "답변 완료",
+          "image_url": ""
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12 16:58:53"
+  "updated_at": "2026-12-12 17:47:05"
 }
