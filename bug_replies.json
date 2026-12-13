@@ -1022,9 +1022,9 @@
       ]
     },
     "261212-WQDB": {
-      "reply": "(사진 첨부)",
-      "image_url": "https://cdn.discordapp.com/attachments/1581183366064242729/1581521220233601084/Screenshot_20261213_125707_Device_care.jpg?ex=6b1f69ea&is=6b1e186a&hm=eddc8a69bbf4ec9d4da4fcd90f8a726091287776c86039dddc5c3ad3ae08de5a&",
-      "replied_at": "2026-12-13 13:00:43",
+      "reply": "배터리 사용량 R9에서 패치됐습니다",
+      "image_url": "",
+      "replied_at": "2026-12-14 07:28:32",
       "status": "답변 완료",
       "history": [
         {
@@ -1098,6 +1098,12 @@
           "replied_at": "2026-12-13 13:00:43",
           "status": "답변 완료",
           "image_url": "https://cdn.discordapp.com/attachments/1581183366064242729/1581521220233601084/Screenshot_20261213_125707_Device_care.jpg?ex=6b1f69ea&is=6b1e186a&hm=eddc8a69bbf4ec9d4da4fcd90f8a726091287776c86039dddc5c3ad3ae08de5a&"
+        },
+        {
+          "reply": "배터리 사용량 R9에서 패치됐습니다",
+          "replied_at": "2026-12-14 07:28:32",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     },
@@ -1538,5 +1544,5 @@
       "history": []
     }
   },
-  "updated_at": "2026-12-14 07:28:16"
+  "updated_at": "2026-12-14 07:28:32"
 }
