@@ -1022,9 +1022,9 @@
       ]
     },
     "261212-WQDB": {
-      "reply": "안녕하세요. 배터리 사용량 패치는 진행중입니다. 커널 패치까지 해야 해서 시간이 좀 걸렸는데요, 최대한 빠르게 패치 할 수 있도록 하겠습니다",
-      "image_url": "",
-      "replied_at": "2026-12-13 13:00:35",
+      "reply": "(사진 첨부)",
+      "image_url": "https://cdn.discordapp.com/attachments/1581183366064242729/1581521220233601084/Screenshot_20261213_125707_Device_care.jpg?ex=6b1f69ea&is=6b1e186a&hm=eddc8a69bbf4ec9d4da4fcd90f8a726091287776c86039dddc5c3ad3ae08de5a&",
+      "replied_at": "2026-12-13 13:00:43",
       "status": "답변 완료",
       "history": [
         {
@@ -1092,6 +1092,12 @@
           "replied_at": "2026-12-13 13:00:35",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "",
+          "replied_at": "2026-12-13 13:00:43",
+          "status": "답변 완료",
+          "image_url": "https://cdn.discordapp.com/attachments/1581183366064242729/1581521220233601084/Screenshot_20261213_125707_Device_care.jpg?ex=6b1f69ea&is=6b1e186a&hm=eddc8a69bbf4ec9d4da4fcd90f8a726091287776c86039dddc5c3ad3ae08de5a&"
         }
       ]
     },
@@ -1410,5 +1416,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-13 13:00:35"
+  "updated_at": "2026-12-13 13:00:43"
 }
