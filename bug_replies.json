@@ -1422,9 +1422,9 @@
       ]
     },
     "261213-HRDM": {
-      "reply": "内核已更新，请通过以下链接下载并刷入新版内核补丁。\n\nhttps://github.com/arkinu19/TB371FC-OneUI9/releases/download/ksu-edl-otg-fix-13/TB371FC_KernelSU_Next_OTG_Fix_EDL_Patch.zip.001\n\n刷入完成后，请测试相关功能是否恢复正常，并将测试结果反馈给我。谢谢！",
+      "reply": "感谢您参与测试！如果之后遇到其他问题，请提交新的反馈工单。谢谢您的支持！",
       "image_url": "",
-      "replied_at": "2026-12-14 02:26:44",
+      "replied_at": "2026-12-14 02:49:01",
       "status": "답변 완료",
       "history": [
         {
@@ -1456,6 +1456,12 @@
           "replied_at": "2026-12-14 02:26:44",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "感谢您参与测试！如果之后遇到其他问题，请提交新的反馈工单。谢谢您的支持！",
+          "replied_at": "2026-12-14 02:49:01",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     },
@@ -1474,5 +1480,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-14 02:26:44"
+  "updated_at": "2026-12-14 02:49:01"
 }
