@@ -1550,9 +1550,9 @@
       "history": []
     },
     "261214-LRSQ": {
-      "reply": "유튜브에 eq test 검색해서 when i go 들었습니다 저는",
+      "reply": "when i get old 군요",
       "image_url": "",
-      "replied_at": "2026-12-14 12:54:48",
+      "replied_at": "2026-12-14 12:55:01",
       "status": "답변 완료",
       "history": [
         {
@@ -1656,6 +1656,12 @@
           "replied_at": "2026-12-14 12:54:48",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "when i get old 군요",
+          "replied_at": "2026-12-14 12:55:01",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     },
@@ -1710,5 +1716,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-14 12:54:48"
+  "updated_at": "2026-12-14 12:55:01"
 }
