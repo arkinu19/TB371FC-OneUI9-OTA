@@ -17,19 +17,19 @@ Cumulative updates for the unofficial One UI 9.0 ROM on the Lenovo Xiaoxin Pad P
 2. You can install the latest cumulative update directly. Check the version and battery level, then leave the tablet powered on until it finishes installing and restarting.
 3. Confirm the installed version after startup. On R8.2 or later, the updater can compare installed patches with the [reference list for your version](../patch-catalogs).
 
-## R9.3 · v26
+## R9.2 · v25
 
-The [R9.3 release](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v26) includes the changes from R9 through R9.2. It improves Smart View compatibility and lets you choose 30fps or 60fps at 1080p on supported displays. Wireless mirroring cannot play DRM-protected video because HDCP is unavailable.
+The latest public OTA is [R9.2](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v25). If a newer version is already installed, do not use this package to downgrade.
 
 ## Download and verify manually
 
-Download `TB371FC_OneUI9.0_R9.3_v26_OTA.zip` under **Assets**. GitHub’s **Source code** archives cannot be installed on the tablet. In the download folder, run this PowerShell command.
+Download `TB371FC_OneUI9.0_R9.2_v25_OTA.zip` under **Assets**. GitHub’s **Source code** archives cannot be installed on the tablet. In the download folder, run this PowerShell command.
 
 ```powershell
-Get-FileHash .\TB371FC_OneUI9.0_R9.3_v26_OTA.zip -Algorithm SHA256
+Get-FileHash .\TB371FC_OneUI9.0_R9.2_v25_OTA.zip -Algorithm SHA256
 ```
 
-The v26 ZIP should have SHA-256 `09b077237f45e56542fd53effadccd5fc2429c5e1415a04b12edf0862d3bc457`. If the values differ, stop the installation.
+The v25 ZIP should have SHA-256 `357124c7f0c92fc9d5b48e060a43e315b0bef7bb606a826ab4271cccdfcb9aca`. If the values differ, stop the installation.
 
 ## Report a problem
 

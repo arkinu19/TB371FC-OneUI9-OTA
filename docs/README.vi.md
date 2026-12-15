@@ -17,21 +17,21 @@ Bản cập nhật tích lũy cho ROM không chính thức dành riêng cho mẫ
 2. Bạn có thể cài trực tiếp bản cập nhật tích lũy mới nhất. Hãy kiểm tra phiên bản sẽ cài và đảm bảo thiết bị còn đủ pin. Không tắt nguồn khi thiết bị đang khởi động lại.
 3. Sau khi cài đặt, hãy kiểm tra lại phiên bản. Từ R8.2 trở lên, bạn có thể [đối chiếu trạng thái bản vá](../patch-catalogs).
 
-## R9.3 · v26
+## R9.2 · v25
 
-Smart View cho phép chọn 30 hoặc 60 khung hình/giây khi phản chiếu không dây ở độ phân giải 1080p. Video được bảo vệ bằng DRM không phát được qua tính năng phản chiếu không dây. Bản cập nhật cũng bao gồm các thay đổi từ R9 đến R9.2. [Bản phát hành](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v26)
+Bản OTA công khai mới nhất là [R9.2](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v25). Nếu đã cài phiên bản mới hơn, đừng dùng gói này để hạ cấp.
 
 ## Tải xuống thủ công
 
-Tải `TB371FC_OneUI9.0_R9.3_v26_OTA.zip` trong mục **Assets** của bản phát hành. Không dùng tệp nén `Source code` để cài đặt.
+Tải `TB371FC_OneUI9.0_R9.2_v25_OTA.zip` trong mục **Assets** của bản phát hành. Không dùng tệp nén `Source code` để cài đặt.
 
 Trong thư mục chứa tệp ZIP vừa tải xuống, chạy lệnh sau bằng PowerShell.
 
 ```powershell
-Get-FileHash .\TB371FC_OneUI9.0_R9.3_v26_OTA.zip -Algorithm SHA256
+Get-FileHash .\TB371FC_OneUI9.0_R9.2_v25_OTA.zip -Algorithm SHA256
 ```
 
-Kiểm tra xem mã SHA-256 có khớp với `09b077237f45e56542fd53effadccd5fc2429c5e1415a04b12edf0862d3bc457` hay không.
+Kiểm tra xem mã SHA-256 có khớp với `357124c7f0c92fc9d5b48e060a43e315b0bef7bb606a826ab4271cccdfcb9aca` hay không.
 
 ## Báo lỗi
 

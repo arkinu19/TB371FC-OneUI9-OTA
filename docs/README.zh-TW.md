@@ -17,19 +17,19 @@
 2. 確認目標版本後，即可直接安裝最新的累積更新。安裝前請確認電量充足，重新啟動期間請勿關機。
 3. 安裝完成後，請檢查目前版本。R8.2 或更新版本也可以[比對修補狀態](../patch-catalogs)。
 
-## R9.3 · v26
+## R9.2 · v25
 
-此版本包含 R9 至 R9.2 的所有更新。Smart View 可在相容的顯示裝置上以 1080p、60 fps 進行螢幕鏡像，也可在更新應用程式的選單中選擇 30 fps。受 DRM 保護的影片無法透過無線鏡像播放。 [查看版本資訊](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v26)
+目前公開的最新 OTA 為 [R9.2](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v25)。若已安裝較新版本，請勿使用此檔案降級。
 
 ## 手動下載
 
 請從發布頁面下載 OTA ZIP，並將計算出的 SHA-256 與發布頁面提供的雜湊值比對。請勿使用 GitHub 自動產生的 **Source code** 壓縮檔。
 
 ```powershell
-Get-FileHash .\TB371FC_OneUI9.0_R9.3_v26_OTA.zip -Algorithm SHA256
+Get-FileHash .\TB371FC_OneUI9.0_R9.2_v25_OTA.zip -Algorithm SHA256
 ```
 
-**v26 · SHA-256** `09b077237f45e56542fd53effadccd5fc2429c5e1415a04b12edf0862d3bc457`
+**v25 · SHA-256** `357124c7f0c92fc9d5b48e060a43e315b0bef7bb606a826ab4271cccdfcb9aca`
 
 ## 回報問題
 
