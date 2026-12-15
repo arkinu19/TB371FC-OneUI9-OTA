@@ -1,0 +1,73 @@
+{
+  "format": 1,
+  "device": "TB371FC",
+  "build": 17,
+  "tag": "kernel-17-qa1",
+  "mode": "pc-only",
+  "packages": [
+    {
+      "variant": "nonroot",
+      "profile": "r5",
+      "name": "TB371FC-K17-nonroot-r5.zip",
+      "size": 20556547,
+      "sha256": "0d1676d3d6e0fc6866c660492ec892311b4252d34df70c0e0d0bfaa7d685eaf7",
+      "target": "a119e73f91cf9cf56a6385e36e96233b2eda54bbd83f16eae451df24f3d3c99b"
+    },
+    {
+      "variant": "nonroot",
+      "profile": "r43",
+      "name": "TB371FC-K17-nonroot-r43.zip",
+      "size": 20556715,
+      "sha256": "8bedbfd335cda046fa5a79171d2b8c0d2e6bdc768e7a40cc01e7db45146a3acc",
+      "target": "0e31daeeaebf1ccc6dfa0719923e17890ebe221e06b6588bbb427f2f80d9bb04"
+    },
+    {
+      "variant": "nonroot",
+      "profile": "r7",
+      "name": "TB371FC-K17-nonroot-r7.zip",
+      "size": 20556692,
+      "sha256": "711d464a4f5d588ab3e9bbbc05d45dbaaa8b7643cc3701588e2d6e56a1085ed8",
+      "target": "0cd58776c2e72c634ea220312c5487e825a3bfbf22fba6a44b9deaa1690dba00"
+    },
+    {
+      "variant": "nonroot",
+      "profile": "r93",
+      "name": "TB371FC-K17-nonroot-r93.zip",
+      "size": 20556674,
+      "sha256": "f31e6b6ee648f70d42936fe716e674a5c47da679c6408fd4df62434bca37547f",
+      "target": "1c9a9dca013bd242adbebe22fcd1cf50d0961161bd49132b707e9b71e9e44341"
+    },
+    {
+      "variant": "ksunext",
+      "profile": "r5",
+      "name": "TB371FC-K17-ksunext-r5.zip",
+      "size": 20606469,
+      "sha256": "567451b29915b7816679fd8dc4ac1120dd5223cd6515b4e7c092bc56c87d41eb",
+      "target": "04b1fad0ab6812b62be42aad6a03d4d6dbe7fa527114e35e685d03f413bd5f44"
+    },
+    {
+      "variant": "ksunext",
+      "profile": "r43",
+      "name": "TB371FC-K17-ksunext-r43.zip",
+      "size": 20606629,
+      "sha256": "55114dc7afea5a0a2d3cd5482342df7ce061bdef6e36f5763c5500400fb8d8f3",
+      "target": "59f4fe8164779f772d6800d32f6b4016a2e6d5d3760586fe1d0fb6b91ebc17a9"
+    },
+    {
+      "variant": "ksunext",
+      "profile": "r7",
+      "name": "TB371FC-K17-ksunext-r7.zip",
+      "size": 20606602,
+      "sha256": "a9fa2b0a335a35b3700fce2be266db620c2f718aead91a2d0c3edd39aef3db9c",
+      "target": "62f3c4df4f7934b05d73ad5eaf0b4ff666417112214dafb66691325d56561f60"
+    },
+    {
+      "variant": "ksunext",
+      "profile": "r93",
+      "name": "TB371FC-K17-ksunext-r93.zip",
+      "size": 20606586,
+      "sha256": "1ae44e4f9da6124a4aea9c19ce2480da2ad209d5b08110b7c48c96d748979cba",
+      "target": "f63888438c9180e87fd0178f7dd074def7b4dd0ebf2e941ebd314cb474c43c0e"
+    }
+  ]
+}
