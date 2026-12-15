@@ -1022,9 +1022,9 @@
       ]
     },
     "261212-WQDB": {
-      "reply": "네 다른분들이 제보해 주셔서 다음버전에 수정버전 패치 예정입니다",
-      "image_url": "",
-      "replied_at": "2026-12-15 20:59:30",
+      "reply": "(사진 첨부)",
+      "image_url": "https://cdn.discordapp.com/attachments/1581183366064242729/1582371167895814164/image.png?ex=6b22817d&is=6b212ffd&hm=a9916b0e73c65c33e5c9dcffbed58bf62ec7c87df6c25c01e74d9cb284e718da&",
+      "replied_at": "2026-12-15 21:18:06",
       "status": "답변 완료",
       "history": [
         {
@@ -1110,6 +1110,12 @@
           "replied_at": "2026-12-15 20:59:30",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "",
+          "replied_at": "2026-12-15 21:18:06",
+          "status": "답변 완료",
+          "image_url": "https://cdn.discordapp.com/attachments/1581183366064242729/1582371167895814164/image.png?ex=6b22817d&is=6b212ffd&hm=a9916b0e73c65c33e5c9dcffbed58bf62ec7c87df6c25c01e74d9cb284e718da&"
         }
       ]
     },
@@ -2094,5 +2100,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-15 20:59:30"
+  "updated_at": "2026-12-15 21:18:06"
 }
