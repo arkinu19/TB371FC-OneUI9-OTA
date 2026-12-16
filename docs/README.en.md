@@ -9,7 +9,7 @@ Cumulative updates for the unofficial One UI 9.0 ROM on the Lenovo Xiaoxin Pad P
 **[Latest OTA](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/latest)** · [Release notes by version](releases.en.md) · [ROM installation guide](https://github.com/arkinu19/TB371FC-OneUI9/blob/main/docs/README.en.md)
 
 > [!IMPORTANT]
-> An OTA ZIP cannot install this ROM on stock ZUI. Back up your files to another device before updating. R10 has not been released yet.
+> An OTA ZIP cannot install this ROM on stock ZUI. Back up your files to another device before updating.
 
 ## Update the tablet
 
@@ -17,19 +17,19 @@ Cumulative updates for the unofficial One UI 9.0 ROM on the Lenovo Xiaoxin Pad P
 2. You can install the latest cumulative update directly. Check the version and battery level, then leave the tablet powered on until it finishes installing and restarting.
 3. Confirm the installed version after startup. On R8.2 or later, the updater can compare installed patches with the [reference list for your version](../patch-catalogs).
 
-## R9.2 · v25
+## R10 · v27
 
-The latest public OTA is [R9.2](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v25). If a newer version is already installed, do not use this package to downgrade.
+The latest public OTA is [R10](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v27). If a newer version is already installed, do not use this package to downgrade.
 
 ## Download and verify manually
 
-Download `TB371FC_OneUI9.0_R9.2_v25_OTA.zip` under **Assets**. GitHub’s **Source code** archives cannot be installed on the tablet. In the download folder, run this PowerShell command.
+Download `TB371FC_OneUI9.0_R10_v27_OTA.zip` under **Assets**. GitHub’s **Source code** archives cannot be installed on the tablet. In the download folder, run this PowerShell command.
 
 ```powershell
-Get-FileHash .\TB371FC_OneUI9.0_R9.2_v25_OTA.zip -Algorithm SHA256
+Get-FileHash .\TB371FC_OneUI9.0_R10_v27_OTA.zip -Algorithm SHA256
 ```
 
-The v25 ZIP should have SHA-256 `357124c7f0c92fc9d5b48e060a43e315b0bef7bb606a826ab4271cccdfcb9aca`. If the values differ, stop the installation.
+The v27 ZIP should have SHA-256 `8b8f99f33a8b68396b2b6c4475859e0b3b7605d53bce8e4cd52a8740562a6f43`. If the values differ, stop the installation.
 
 ## Report a problem
 

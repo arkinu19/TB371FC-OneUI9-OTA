@@ -9,7 +9,7 @@ Lenovo Xiaoxin Pad Pro 12.7（2023）の TB371FC 専用の非公式 ROM 向け�
 [最新の OTA](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/latest) · [バージョン別の変更履歴](releases.ja.md) · [ROM インストールガイド](https://github.com/arkinu19/TB371FC-OneUI9/blob/main/docs/README.ja.md)
 
 > [!IMPORTANT]
-> 純正 ZUI からこの ROM を初めてインストールする場合、OTA ZIP は使用できません。作業前にデータをバックアップしてください。R10 はまだ公開されていません。
+> 純正 ZUI からこの ROM を初めてインストールする場合、OTA ZIP は使用できません。作業前にデータをバックアップしてください。
 
 ## アップデート方法
 
@@ -17,21 +17,21 @@ Lenovo Xiaoxin Pad Pro 12.7（2023）の TB371FC 専用の非公式 ROM 向け�
 2. 最新の累積アップデートを直接インストールできます。インストールするバージョンを確認し、バッテリー残量が十分な状態で開始してください。再起動中は電源を切らないでください。
 3. インストール後にバージョンを確認してください。R8.2 以降では、[パッチの適用状況を比較](../patch-catalogs)できます。
 
-## R9.2 · v25
+## R10 · v27
 
-現在公開中の最新 OTA は [R9.2](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v25) です。すでに新しいバージョンを使用中の場合、このファイルでダウングレードしないでください。
+現在公開中の最新 OTA は [R10](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v27) です。すでに新しいバージョンを使用中の場合、このファイルでダウングレードしないでください。
 
 ## 手動ダウンロード
 
-リリースの **Assets** から `TB371FC_OneUI9.0_R9.2_v25_OTA.zip` をダウンロードしてください。`Source code` のアーカイブはインストールに使用できません。
+リリースの **Assets** から `TB371FC_OneUI9.0_R10_v27_OTA.zip` をダウンロードしてください。`Source code` のアーカイブはインストールに使用できません。
 
 ダウンロードした ZIP があるフォルダーで、PowerShell の次のコマンドを実行します。
 
 ```powershell
-Get-FileHash .\TB371FC_OneUI9.0_R9.2_v25_OTA.zip -Algorithm SHA256
+Get-FileHash .\TB371FC_OneUI9.0_R10_v27_OTA.zip -Algorithm SHA256
 ```
 
-SHA-256 が `357124c7f0c92fc9d5b48e060a43e315b0bef7bb606a826ab4271cccdfcb9aca` と一致することを確認してください。
+SHA-256 が `8b8f99f33a8b68396b2b6c4475859e0b3b7605d53bce8e4cd52a8740562a6f43` と一致することを確認してください。
 
 ## 問題の報告
 

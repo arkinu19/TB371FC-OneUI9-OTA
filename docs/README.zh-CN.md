@@ -9,7 +9,7 @@
 [最新 OTA](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/latest) · [各版本更新记录](releases.zh-CN.md) · [ROM 安装指南](https://github.com/arkinu19/TB371FC-OneUI9/blob/main/docs/README.zh-CN.md)
 
 > [!IMPORTANT]
-> 从原厂 ZUI 首次安装 One UI 时，请按 ROM 安装指南操作。OTA ZIP 无法用于首次安装。更新前请备份数据。R10 尚未发布。
+> 从原厂 ZUI 首次安装 One UI 时，请按 ROM 安装指南操作。OTA ZIP 无法用于首次安装。更新前请备份数据。
 
 ## 更新方法
 
@@ -17,19 +17,19 @@
 2. 确认目标版本后，可以直接安装最新的累积更新。安装前请确保电量充足，重启过程中请勿关机。
 3. 安装完成后，请检查当前版本。R8.2 或更高版本还可以[对照补丁状态](../patch-catalogs)。
 
-## R9.2 · v25
+## R10 · v27
 
-当前公开的最新 OTA 为 [R9.2](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v25)。如果已安装更高版本，请勿使用此文件降级。
+当前公开的最新 OTA 为 [R10](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v27)。如果已安装更高版本，请勿使用此文件降级。
 
 ## 手动下载
 
 请从发布页面下载 OTA ZIP，并将计算出的 SHA-256 与发布页面提供的校验值比对。请勿使用 GitHub 自动生成的 **Source code** 压缩包。
 
 ```powershell
-Get-FileHash .\TB371FC_OneUI9.0_R9.2_v25_OTA.zip -Algorithm SHA256
+Get-FileHash .\TB371FC_OneUI9.0_R10_v27_OTA.zip -Algorithm SHA256
 ```
 
-**v25 · SHA-256** `357124c7f0c92fc9d5b48e060a43e315b0bef7bb606a826ab4271cccdfcb9aca`
+**v27 · SHA-256** `8b8f99f33a8b68396b2b6c4475859e0b3b7605d53bce8e4cd52a8740562a6f43`
 
 ## 报告问题
 

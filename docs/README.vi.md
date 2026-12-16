@@ -9,7 +9,7 @@ Bản cập nhật tích lũy cho ROM không chính thức dành riêng cho mẫ
 [OTA mới nhất](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/latest) · [Nhật ký thay đổi theo phiên bản](releases.vi.md) · [Hướng dẫn cài ROM](https://github.com/arkinu19/TB371FC-OneUI9/blob/main/docs/README.vi.md)
 
 > [!IMPORTANT]
-> Không thể dùng tệp ZIP OTA để cài ROM lần đầu từ ZUI gốc. Hãy sao lưu dữ liệu trước khi thực hiện. R10 chưa được phát hành.
+> Không thể dùng tệp ZIP OTA để cài ROM lần đầu từ ZUI gốc. Hãy sao lưu dữ liệu trước khi thực hiện.
 
 ## Cách cập nhật
 
@@ -17,21 +17,21 @@ Bản cập nhật tích lũy cho ROM không chính thức dành riêng cho mẫ
 2. Bạn có thể cài trực tiếp bản cập nhật tích lũy mới nhất. Hãy kiểm tra phiên bản sẽ cài và đảm bảo thiết bị còn đủ pin. Không tắt nguồn khi thiết bị đang khởi động lại.
 3. Sau khi cài đặt, hãy kiểm tra lại phiên bản. Từ R8.2 trở lên, bạn có thể [đối chiếu trạng thái bản vá](../patch-catalogs).
 
-## R9.2 · v25
+## R10 · v27
 
-Bản OTA công khai mới nhất là [R9.2](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v25). Nếu đã cài phiên bản mới hơn, đừng dùng gói này để hạ cấp.
+Bản OTA công khai mới nhất là [R10](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v27). Nếu đã cài phiên bản mới hơn, đừng dùng gói này để hạ cấp.
 
 ## Tải xuống thủ công
 
-Tải `TB371FC_OneUI9.0_R9.2_v25_OTA.zip` trong mục **Assets** của bản phát hành. Không dùng tệp nén `Source code` để cài đặt.
+Tải `TB371FC_OneUI9.0_R10_v27_OTA.zip` trong mục **Assets** của bản phát hành. Không dùng tệp nén `Source code` để cài đặt.
 
 Trong thư mục chứa tệp ZIP vừa tải xuống, chạy lệnh sau bằng PowerShell.
 
 ```powershell
-Get-FileHash .\TB371FC_OneUI9.0_R9.2_v25_OTA.zip -Algorithm SHA256
+Get-FileHash .\TB371FC_OneUI9.0_R10_v27_OTA.zip -Algorithm SHA256
 ```
 
-Kiểm tra xem mã SHA-256 có khớp với `357124c7f0c92fc9d5b48e060a43e315b0bef7bb606a826ab4271cccdfcb9aca` hay không.
+Kiểm tra xem mã SHA-256 có khớp với `8b8f99f33a8b68396b2b6c4475859e0b3b7605d53bce8e4cd52a8740562a6f43` hay không.
 
 ## Báo lỗi
 
