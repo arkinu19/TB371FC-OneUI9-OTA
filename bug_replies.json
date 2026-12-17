@@ -2606,9 +2606,9 @@
       ]
     },
     "261218-3URA": {
-      "reply": "가능하시다면 전체 다 보내주시면 감사하겠습니다",
+      "reply": "https://url.kr/jbjriy 여기에 들어오셔서",
       "image_url": "",
-      "replied_at": "2026-12-18 08:47:49",
+      "replied_at": "2026-12-18 08:51:09",
       "status": "답변 완료",
       "history": [
         {
@@ -2748,9 +2748,15 @@
           "replied_at": "2026-12-18 08:47:49",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "https://url.kr/jbjriy 여기에 들어오셔서",
+          "replied_at": "2026-12-18 08:51:09",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-18 08:47:49"
+  "updated_at": "2026-12-18 08:51:09"
 }
