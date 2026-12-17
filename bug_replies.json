@@ -2372,9 +2372,9 @@
       ]
     },
     "261217-3HC7": {
-      "reply": "📋 개발자가 추가 진단 로그 수집을 요청했습니다.\n· 요청 항목: 지정 파일 읽기 (/sys/bus/i2c/devices/5-0060/uevent) (`file:/sys/bus/i2c/devices/5-0060/uevent`)\n아래 [승인 후 전송] 버튼을 누르면 해당 진단 로그만 수집하여 이 문의에 자동 첨부합니다.\n[[TB371FC_DIAG_REQ:v1:file:/sys/bus/i2c/devices/5-0060/uevent:req_a3bcdb14]]",
+      "reply": "일단 제 기기는 잘 연결됩니다",
       "image_url": "",
-      "replied_at": "2026-12-17 10:16:25",
+      "replied_at": "2026-12-17 10:16:58",
       "status": "답변 완료",
       "history": [
         {
@@ -2526,9 +2526,15 @@
           "replied_at": "2026-12-17 10:16:25",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "일단 제 기기는 잘 연결됩니다",
+          "replied_at": "2026-12-17 10:16:58",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-17 10:16:25"
+  "updated_at": "2026-12-17 10:16:58"
 }
