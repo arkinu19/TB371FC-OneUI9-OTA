@@ -2384,8 +2384,8 @@
     "261216-RY7H": {
       "reply": "大家好，R11 版本即将更新。\n更新后，请同时进行内核更新。",
       "image_url": "",
-      "replied_at": "2026-12-18 11:28:11",
-      "status": "답변 완료",
+      "replied_at": "2026-12-18 19:50:55",
+      "status": "closed",
       "history": [
         {
           "reply": "目前已确认内核更新问题和 Bixby 无法正常使用的问题，相关修复补丁将在下一次更新中加入。\n\n另外，无法通过 OTA 更新内核的原因是您的设备处于 Bootloader 解锁（Unlock）状态。目前 OTA 应用的内核更新功能仅支持 Bootloader 锁定（Lock）状态的设备。\n\n您可以等待下一次更新，或者通过以下链接下载 Flash 刷机工具，使用其中的内核更新功能进行更新。\n\nhttps://github.com/arkinu19/TB371FC-Flash",
@@ -2900,5 +2900,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-18 19:50:40"
+  "updated_at": "2026-12-18 19:50:55"
 }
