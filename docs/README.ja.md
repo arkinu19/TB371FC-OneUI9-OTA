@@ -17,21 +17,21 @@ Lenovo Xiaoxin Pad Pro 12.7（2023）の TB371FC 専用の非公式 ROM 向け�
 2. 最新の累積アップデートを直接インストールできます。インストールするバージョンを確認し、バッテリー残量が十分な状態で開始してください。再起動中は電源を切らないでください。
 3. インストール後にバージョンを確認してください。R8.2 以降では、[パッチの適用状況を比較](../patch-catalogs)できます。
 
-## R10 · v27
+## R11 · v28
 
-現在公開中の最新 OTA は [R10](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v27) です。すでに新しいバージョンを使用中の場合、このファイルでダウングレードしないでください。
+現在公開中の最新 OTA は [R11](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v28) です。すでに新しいバージョンを使用中の場合、このファイルでダウングレードしないでください。
 
 ## 手動ダウンロード
 
-リリースの **Assets** から `TB371FC_OneUI9.0_R10_v27_OTA.zip` をダウンロードしてください。`Source code` のアーカイブはインストールに使用できません。
+リリースの **Assets** から `TB371FC_OneUI9.0_R11_v28_OTA.zip` をダウンロードしてください。`Source code` のアーカイブはインストールに使用できません。
 
 ダウンロードした ZIP があるフォルダーで、PowerShell の次のコマンドを実行します。
 
 ```powershell
-Get-FileHash .\TB371FC_OneUI9.0_R10_v27_OTA.zip -Algorithm SHA256
+Get-FileHash .\TB371FC_OneUI9.0_R11_v28_OTA.zip -Algorithm SHA256
 ```
 
-SHA-256 が `8b8f99f33a8b68396b2b6c4475859e0b3b7605d53bce8e4cd52a8740562a6f43` と一致することを確認してください。
+SHA-256 が `d6d87f2dd834a899dc1dae0928eaebfd9f4d40af127787748ede1dbb5e4ebcdb` と一致することを確認してください。
 
 ## 問題の報告
 

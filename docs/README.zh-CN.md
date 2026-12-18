@@ -17,19 +17,19 @@
 2. 确认目标版本后，可以直接安装最新的累积更新。安装前请确保电量充足，重启过程中请勿关机。
 3. 安装完成后，请检查当前版本。R8.2 或更高版本还可以[对照补丁状态](../patch-catalogs)。
 
-## R10 · v27
+## R11 · v28
 
-当前公开的最新 OTA 为 [R10](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v27)。如果已安装更高版本，请勿使用此文件降级。
+当前公开的最新 OTA 为 [R11](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v28)。如果已安装更高版本，请勿使用此文件降级。
 
 ## 手动下载
 
 请从发布页面下载 OTA ZIP，并将计算出的 SHA-256 与发布页面提供的校验值比对。请勿使用 GitHub 自动生成的 **Source code** 压缩包。
 
 ```powershell
-Get-FileHash .\TB371FC_OneUI9.0_R10_v27_OTA.zip -Algorithm SHA256
+Get-FileHash .\TB371FC_OneUI9.0_R11_v28_OTA.zip -Algorithm SHA256
 ```
 
-**v27 · SHA-256** `8b8f99f33a8b68396b2b6c4475859e0b3b7605d53bce8e4cd52a8740562a6f43`
+**v28 · SHA-256** `d6d87f2dd834a899dc1dae0928eaebfd9f4d40af127787748ede1dbb5e4ebcdb`
 
 ## 报告问题
 

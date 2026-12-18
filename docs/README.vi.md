@@ -17,21 +17,21 @@ Bản cập nhật tích lũy cho ROM không chính thức dành riêng cho mẫ
 2. Bạn có thể cài trực tiếp bản cập nhật tích lũy mới nhất. Hãy kiểm tra phiên bản sẽ cài và đảm bảo thiết bị còn đủ pin. Không tắt nguồn khi thiết bị đang khởi động lại.
 3. Sau khi cài đặt, hãy kiểm tra lại phiên bản. Từ R8.2 trở lên, bạn có thể [đối chiếu trạng thái bản vá](../patch-catalogs).
 
-## R10 · v27
+## R11 · v28
 
-Bản OTA công khai mới nhất là [R10](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v27). Nếu đã cài phiên bản mới hơn, đừng dùng gói này để hạ cấp.
+Bản OTA công khai mới nhất là [R11](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v28). Nếu đã cài phiên bản mới hơn, đừng dùng gói này để hạ cấp.
 
 ## Tải xuống thủ công
 
-Tải `TB371FC_OneUI9.0_R10_v27_OTA.zip` trong mục **Assets** của bản phát hành. Không dùng tệp nén `Source code` để cài đặt.
+Tải `TB371FC_OneUI9.0_R11_v28_OTA.zip` trong mục **Assets** của bản phát hành. Không dùng tệp nén `Source code` để cài đặt.
 
 Trong thư mục chứa tệp ZIP vừa tải xuống, chạy lệnh sau bằng PowerShell.
 
 ```powershell
-Get-FileHash .\TB371FC_OneUI9.0_R10_v27_OTA.zip -Algorithm SHA256
+Get-FileHash .\TB371FC_OneUI9.0_R11_v28_OTA.zip -Algorithm SHA256
 ```
 
-Kiểm tra xem mã SHA-256 có khớp với `8b8f99f33a8b68396b2b6c4475859e0b3b7605d53bce8e4cd52a8740562a6f43` hay không.
+Kiểm tra xem mã SHA-256 có khớp với `d6d87f2dd834a899dc1dae0928eaebfd9f4d40af127787748ede1dbb5e4ebcdb` hay không.
 
 ## Báo lỗi
 
