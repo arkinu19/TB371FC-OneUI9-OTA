@@ -2084,9 +2084,9 @@
       "history": []
     },
     "261214-LRSQ": {
-      "reply": "(사진 첨부)",
-      "image_url": "https://cdn.discordapp.com/attachments/1581820494334926988/1583850945475780800/image.png?ex=6b27e3a3&is=6b269223&hm=531a0552ad852f287cf27f2bb2b3cfb87f5d0daf573e90398bcd83c162dc60ec&",
-      "replied_at": "2026-12-19 23:18:12",
+      "reply": "곧 패치 올라갑니당",
+      "image_url": "",
+      "replied_at": "2026-12-19 23:18:17",
       "status": "답변 완료",
       "history": [
         {
@@ -2400,6 +2400,12 @@
           "replied_at": "2026-12-19 23:18:12",
           "status": "답변 완료",
           "image_url": "https://cdn.discordapp.com/attachments/1581820494334926988/1583850945475780800/image.png?ex=6b27e3a3&is=6b269223&hm=531a0552ad852f287cf27f2bb2b3cfb87f5d0daf573e90398bcd83c162dc60ec&"
+        },
+        {
+          "reply": "곧 패치 올라갑니당",
+          "replied_at": "2026-12-19 23:18:17",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     },
@@ -3448,5 +3454,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19 23:18:12"
+  "updated_at": "2026-12-19 23:18:17"
 }
