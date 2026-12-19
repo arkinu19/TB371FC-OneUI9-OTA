@@ -3296,9 +3296,9 @@
       ]
     },
     "261219-83YC": {
-      "reply": "네 감사합니다",
-      "image_url": "",
-      "replied_at": "2026-12-19 19:01:26",
+      "reply": "(사진 첨부)",
+      "image_url": "https://cdn.discordapp.com/attachments/1583730688182583418/1583807289729486990/image.png?ex=6b27bafb&is=6b26697b&hm=4a49336ddfb3cc2c2e85291c63aec964f14e99e071d3aecb24f8ede0ab50b2c0&",
+      "replied_at": "2026-12-19 20:24:44",
       "status": "답변 완료",
       "history": [
         {
@@ -3396,9 +3396,15 @@
           "replied_at": "2026-12-19 19:01:26",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "",
+          "replied_at": "2026-12-19 20:24:44",
+          "status": "답변 완료",
+          "image_url": "https://cdn.discordapp.com/attachments/1583730688182583418/1583807289729486990/image.png?ex=6b27bafb&is=6b26697b&hm=4a49336ddfb3cc2c2e85291c63aec964f14e99e071d3aecb24f8ede0ab50b2c0&"
         }
       ]
     }
   },
-  "updated_at": "2026-12-19 19:01:26"
+  "updated_at": "2026-12-19 20:24:44"
 }
