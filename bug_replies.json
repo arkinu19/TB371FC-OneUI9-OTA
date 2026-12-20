@@ -3654,7 +3654,21 @@
           "image_url": ""
         }
       ]
+    },
+    "261220-LBZJ": {
+      "reply": "I've reviewed the logs and am currently working on a fix. Thank you for taking the time to report this issue. Your feedback is greatly appreciated.",
+      "image_url": "",
+      "replied_at": "2026-12-20 17:41:02",
+      "status": "답변 완료",
+      "history": [
+        {
+          "reply": "I've reviewed the logs and am currently working on a fix. Thank you for taking the time to report this issue. Your feedback is greatly appreciated.",
+          "replied_at": "2026-12-20 17:41:02",
+          "status": "답변 완료",
+          "image_url": ""
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-20 17:01:50"
+  "updated_at": "2026-12-20 17:41:02"
 }
