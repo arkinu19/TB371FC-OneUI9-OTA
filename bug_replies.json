@@ -3758,9 +3758,9 @@
       ]
     },
     "261220-N9GB": {
-      "reply": "https://discord.gg/qv2ySaf2U",
+      "reply": "여기에 오셔서 주셔도 됩니다",
       "image_url": "",
-      "replied_at": "2026-12-21 00:24:02",
+      "replied_at": "2026-12-21 00:24:08",
       "status": "답변 완료",
       "history": [
         {
@@ -3804,9 +3804,15 @@
           "replied_at": "2026-12-21 00:24:02",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "여기에 오셔서 주셔도 됩니다",
+          "replied_at": "2026-12-21 00:24:08",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-21 00:24:02"
+  "updated_at": "2026-12-21 00:24:08"
 }
