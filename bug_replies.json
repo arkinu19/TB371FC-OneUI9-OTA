@@ -3720,9 +3720,9 @@
       ]
     },
     "261220-XJT4": {
-      "reply": "您发送的内容在第 4 项「oat 缓存校验失败（boot image 与预编译 oat 不同步）」中的 22 [14](https://cdn.discordapp.com/emojis/1148005333965492264.webp?size=48&name=14&lossless=true) 39.115 Could not load runtime generated app image: Boot image checksum misma 处被截断了。\n\n麻烦您将剩余内容分段重新发送，谢谢！",
+      "reply": "您发送的内容在「P2 HIDL/AIDL gadget HAL、USB Check File、dwc3 PHY/redriver、oat 缓存」处被截断了，麻烦您继续发送剩余内容，谢谢！",
       "image_url": "",
-      "replied_at": "2026-12-20 23:33:49",
+      "replied_at": "2026-12-20 23:38:33",
       "status": "답변 완료",
       "history": [
         {
@@ -3742,9 +3742,15 @@
           "replied_at": "2026-12-20 23:33:49",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "您发送的内容在「P2 HIDL/AIDL gadget HAL、USB Check File、dwc3 PHY/redriver、oat 缓存」处被截断了，麻烦您继续发送剩余内容，谢谢！",
+          "replied_at": "2026-12-20 23:38:33",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-20 23:33:49"
+  "updated_at": "2026-12-20 23:38:33"
 }
