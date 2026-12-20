@@ -3758,9 +3758,9 @@
       ]
     },
     "261220-N9GB": {
-      "reply": "구글 드라이브 등에 올려서 공유 링크 올려주세요",
+      "reply": "https://discord.gg/qv2ySaf2U",
       "image_url": "",
-      "replied_at": "2026-12-21 00:23:49",
+      "replied_at": "2026-12-21 00:24:02",
       "status": "답변 완료",
       "history": [
         {
@@ -3798,9 +3798,15 @@
           "replied_at": "2026-12-21 00:23:49",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "https://discord.gg/qv2ySaf2U",
+          "replied_at": "2026-12-21 00:24:02",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-21 00:23:49"
+  "updated_at": "2026-12-21 00:24:02"
 }
