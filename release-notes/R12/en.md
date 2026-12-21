@@ -55,6 +55,7 @@ In tests based on 077, Quick settings had fewer long frame intervals. Recents ha
 - Enabling the pen overlay or quick menu with accessibility off opens an explanation and accessibility settings. The option stays off until access is granted.
 - The app and widget now say **Bluetooth disconnected** instead of “Waiting for connection”. The recheck delay after pen removal and Air Command conditions are unchanged.
 - Pen Assistant updates are also checked when a kernel operation is on hold at boot.
+- **Using the eraser in Samsung Notes** — Press and hold the pen button while the pen is outside the screen’s detection range. Keep holding it as you touch the tip to the screen to erase from the first stroke.
 
 ## 6. Bixby and Samsung Account
 

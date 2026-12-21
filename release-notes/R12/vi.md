@@ -56,6 +56,7 @@ Trong thử nghiệm dựa trên bản 077, khoảng cách dài giữa các khun
 - Khi bật lớp phủ bút hoặc menu nhanh mà Trợ năng đang tắt, ứng dụng hướng dẫn rồi mở cài đặt Trợ năng. Nếu không cấp quyền, tùy chọn vẫn tắt.
 - Đổi “Đang chờ kết nối” thành “Chưa kết nối Bluetooth” trong ứng dụng và tiện ích. Giữ thời gian kiểm tra lại sau khi tháo bút và điều kiện hoạt động của Air Command.
 - Kiểm tra cập nhật Trợ lý bút cả khi khởi động với thao tác nhân đang chờ.
+- **Cách dùng tẩy trong Samsung Notes** — Nhấn giữ nút trên bút khi bút còn ở ngoài phạm vi nhận diện của màn hình. Tiếp tục giữ nút khi chạm đầu bút vào màn hình để tẩy ngay từ nét đầu tiên.
 
 ## 6. Bixby và Samsung Account
 
