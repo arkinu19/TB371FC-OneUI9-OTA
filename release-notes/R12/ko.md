@@ -6,6 +6,8 @@
 
 설정 → 소프트웨어 업데이트에서 설치하세요. 현재 커널은 유지됩니다. Flash를 사용할 때는 별도 EDL 패키지를 선택하세요. [R12 EDL · Flash](https://github.com/arkinu19/TB371FC-OneUI9/releases/tag/oneui9-edl-r12)
 
+R12 EDL 설치 후에도 OTA 앱에 R10 등 이전 ROM 버전이 표시되면 **공지사항 및 패치노트 → 공지사항**에서 기존 OTA 패치 제거 방법을 확인하세요. 커널만 구버전이라면 패치를 제거할 필요가 없습니다.
+
 # TB371FC One UI 9.0 R12 전체 패치노트
 
 R11.3 → R12 · 버전 32 · 최종 빌드 078

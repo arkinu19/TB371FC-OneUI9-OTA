@@ -2,6 +2,8 @@ Nếu không thể cập nhật do lỗi nhân hệ thống sau khi lên R11.3, 
 
 Cài đặt từ Cài đặt → Cập nhật phần mềm. Giữ nguyên nhân hiện tại. Với Flash, hãy dùng gói EDL riêng. [R12 EDL · Flash](https://github.com/arkinu19/TB371FC-OneUI9/releases/tag/oneui9-edl-r12)
 
+Nếu ứng dụng OTA vẫn hiển thị ROM cũ như R10 sau khi cài R12 qua EDL, hãy mở **Thông báo và ghi chú bản vá → Thông báo** để xem cách gỡ bản vá OTA cũ. Nếu chỉ có nhân hệ thống là phiên bản cũ, bạn không cần gỡ bản vá.
+
 # TB371FC One UI 9.0 · R11.3 → R12 · v32 · 078
 
 ## 1. Màn hình và bảng cài đặt nhanh

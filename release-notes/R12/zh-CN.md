@@ -2,6 +2,8 @@
 
 请在设置 → 软件更新中安装。保留当前内核。使用 Flash 时请选择单独的 EDL 包。 [R12 EDL · Flash](https://github.com/arkinu19/TB371FC-OneUI9/releases/tag/oneui9-edl-r12)
 
+安装 R12 EDL 后，如果 OTA 应用仍显示 R10 等旧版 ROM，请打开**公告与更新说明 → 公告**，查看如何移除旧 OTA 补丁。如果只有内核版本较旧，无需移除补丁。
+
 # TB371FC One UI 9.0 · R11.3 → R12 · v32 · 078
 
 ## 1. 屏幕与快捷面板

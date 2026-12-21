@@ -2,6 +2,8 @@ If a kernel issue prevents updates after R11.3, use [Flash V1.4.2](https://githu
 
 Install from Settings → Software update. Your kernel is preserved. For Flash, use the separate EDL package. [R12 EDL · Flash](https://github.com/arkinu19/TB371FC-OneUI9/releases/tag/oneui9-edl-r12)
 
+If the OTA app still shows an older ROM such as R10 after installing R12 via EDL, open **Notices and patch notes → Notices** for instructions on removing old OTA patches. If only the kernel is older, leave the patches in place.
+
 # TB371FC One UI 9.0 · R11.3 → R12 · v32 · 078
 
 ## 1. Display and Quick settings
