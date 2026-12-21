@@ -1,6 +1,31 @@
 {
   "announcements": [
     {
+      "id": "pen-refresh-rate-120hz",
+      "revision": 2,
+      "published_at": "2026-12-21",
+      "title": "펜 입력이 되지 않을 때 화면 주사율 설정 안내",
+      "body": "144 Hz 가변 또는 고정 모드에서 펜 입력이 되지 않으면 화면 주사율을 120 Hz로 변경해 보세요.\n\nOTA 앱 → 기기 설정 → 화면 주사율에서 원하는 모드를 선택하세요.\n\n• 가변 모드 — ‘최대 120 Hz’ 선택\n• 고정 모드 — ‘고급 · 고정 모드’에서 ‘고정 120 Hz’ 선택\n\n설정을 변경한 뒤 펜으로 다시 필기해 보세요.",
+      "title_i18n": {
+        "ko": "펜 입력이 되지 않을 때 화면 주사율 설정 안내",
+        "en": "Pen not responding? Try a 120 Hz refresh rate",
+        "ja": "ペン入力ができない場合のリフレッシュレート設定",
+        "zh-CN": "手写笔无响应时如何调整屏幕刷新率",
+        "zh-TW": "觸控筆無反應時如何調整螢幕更新率",
+        "vi": "Cách chỉnh tần số quét khi bút không phản hồi",
+        "ru": "Как настроить частоту обновления, если перо не реагирует"
+      },
+      "body_i18n": {
+        "ko": "144 Hz 가변 또는 고정 모드에서 펜 입력이 되지 않으면 화면 주사율을 120 Hz로 변경해 보세요.\n\nOTA 앱 → 기기 설정 → 화면 주사율에서 원하는 모드를 선택하세요.\n\n• 가변 모드 — ‘최대 120 Hz’ 선택\n• 고정 모드 — ‘고급 · 고정 모드’에서 ‘고정 120 Hz’ 선택\n\n설정을 변경한 뒤 펜으로 다시 필기해 보세요.",
+        "en": "If the pen stops responding at an adaptive or fixed 144 Hz, try switching to 120 Hz.\n\nOpen the OTA app → Device settings → Refresh rate and choose a mode.\n\n• Adaptive — Select “Up to 120 Hz”.\n• Fixed — Open “Advanced · Fixed rate” and select “Fixed 120 Hz”.\n\nTry writing with the pen again.",
+        "ja": "可変または固定の 144 Hz でペンが反応しない場合は、120 Hz に変更してみてください。\n\nOTA アプリ → 端末設定 → 画面のリフレッシュレートで、希望のモードを選びます。\n\n• 可変 — 「最大 120 Hz」を選択\n• 固定 — 「詳細設定 · 固定」で「固定 120 Hz」を選択\n\n変更後、もう一度ペンで書いてみてください。",
+        "zh-CN": "如果在自适应或固定 144 Hz 模式下手写笔没有反应，请尝试将刷新率调至 120 Hz。\n\n打开 OTA 应用 → 设备设置 → 屏幕刷新率，选择所需模式。\n\n• 自适应模式 — 选择“最高 120 Hz”\n• 固定模式 — 在“高级 · 固定”中选择“固定 120 Hz”\n\n更改设置后，请再次尝试用笔书写。",
+        "zh-TW": "如果在自適應或固定 144 Hz 模式下觸控筆沒有反應，請嘗試將更新率調至 120 Hz。\n\n開啟 OTA 應用程式 → 裝置設定 → 螢幕更新率，選擇所需的模式。\n\n• 自適應模式 — 選擇「最高 120 Hz」\n• 固定模式 — 在「進階 · 固定」中選擇「固定 120 Hz」\n\n變更設定後，請再次嘗試用筆書寫。",
+        "vi": "Nếu bút không phản hồi ở chế độ 144 Hz thích ứng hoặc cố định, hãy thử chuyển sang 120 Hz.\n\nMở ứng dụng OTA → Cài đặt thiết bị → Tần số quét và chọn chế độ mong muốn.\n\n• Thích ứng — Chọn “Tối đa 120 Hz”.\n• Cố định — Mở “Nâng cao · Cố định” rồi chọn “Cố định 120 Hz”.\n\nSau khi thay đổi, hãy thử viết lại bằng bút.",
+        "ru": "Если перо не реагирует при адаптивной или фиксированной частоте 144 Гц, попробуйте переключиться на 120 Гц.\n\nВ приложении OTA откройте «Настройки устройства» → «Частота обновления» и выберите режим.\n\n• Адаптивный — выберите «До 120 Hz».\n• Фиксированный — откройте «Дополнительно · Фикс.» и выберите «Фикс. 120 Hz».\n\nПосле изменения настроек попробуйте снова писать пером."
+      }
+    },
+    {
       "id": "r12-edl-ota-rollback",
       "revision": 1,
       "published_at": "2026-12-21",
