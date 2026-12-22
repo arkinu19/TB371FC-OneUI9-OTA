@@ -4354,7 +4354,21 @@
           "image_url": ""
         }
       ]
+    },
+    "261223-PTZ9": {
+      "reply": "Thank you for the detailed bug report. I’ll include the fix in the next patch.",
+      "image_url": "",
+      "replied_at": "2026-12-23 04:01:45",
+      "status": "답변 완료",
+      "history": [
+        {
+          "reply": "Thank you for the detailed bug report. I’ll include the fix in the next patch.",
+          "replied_at": "2026-12-23 04:01:45",
+          "status": "답변 완료",
+          "image_url": ""
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-22 23:25:02"
+  "updated_at": "2026-12-23 04:01:45"
 }
