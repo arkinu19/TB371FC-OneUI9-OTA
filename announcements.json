@@ -1,6 +1,31 @@
 {
   "announcements": [
     {
+      "id": "r12-force-update-flash-150",
+      "revision": 3,
+      "published_at": "2026-12-22",
+      "title": "R12 강제 업데이트 안내",
+      "body": "TB371FC Flash 1.5.0을 공개했습니다. 기존 플래시 유틸리티를 사용 중인 분도 새 버전을 다운로드해 주세요.\n\nR5부터 R12까지 다양한 설치 기반과 버전이 Unknown으로 표시되는 경우를 고려해 만들었습니다. 모든 환경에서 테스트할 수 없어 실기 검증은 완료하지 못했습니다.\n\n강제 업데이트는 시스템과 커널을 R12 078과 비루팅 커널 #49로 교체합니다. 원본 파티션은 자동으로 백업되지 않습니다. 부팅이 되지 않거나 데이터가 손실될 수 있으니 중요한 자료를 먼저 PC 등 다른 곳에 백업해 주세요.\n\nWindows용 ZIP의 압축을 새 폴더에 풀고 Flash를 실행하세요. ‘강제 업데이트’를 누른 뒤 R12 패키지를 선택하고 화면 안내에 따라 진행하세요.\n\nFlash 1.5.0\nhttps://github.com/arkinu19/TB371FC-Flash/releases/tag/v1.5.0",
+      "title_i18n": {
+        "ko": "R12 강제 업데이트 안내",
+        "en": "R12 force update",
+        "ja": "R12 強制更新のお知らせ",
+        "zh-CN": "R12 强制更新说明",
+        "zh-TW": "R12 強制更新說明",
+        "vi": "Thông báo ép cập nhật R12",
+        "ru": "Принудительное обновление до R12"
+      },
+      "body_i18n": {
+        "ko": "TB371FC Flash 1.5.0을 공개했습니다. 기존 플래시 유틸리티를 사용 중인 분도 새 버전을 다운로드해 주세요.\n\nR5부터 R12까지 다양한 설치 기반과 버전이 Unknown으로 표시되는 경우를 고려해 만들었습니다. 모든 환경에서 테스트할 수 없어 실기 검증은 완료하지 못했습니다.\n\n강제 업데이트는 시스템과 커널을 R12 078과 비루팅 커널 #49로 교체합니다. 원본 파티션은 자동으로 백업되지 않습니다. 부팅이 되지 않거나 데이터가 손실될 수 있으니 중요한 자료를 먼저 PC 등 다른 곳에 백업해 주세요.\n\nWindows용 ZIP의 압축을 새 폴더에 풀고 Flash를 실행하세요. ‘강제 업데이트’를 누른 뒤 R12 패키지를 선택하고 화면 안내에 따라 진행하세요.\n\nFlash 1.5.0\nhttps://github.com/arkinu19/TB371FC-Flash/releases/tag/v1.5.0",
+        "en": "TB371FC Flash 1.5.0 is available. Please download the new version even if you already have Flash installed.\n\nThis update was designed for a range of installations from R5 to R12, including devices showing Unknown. We could not test every configuration, so device testing is incomplete.\n\nIt replaces the system and kernel with R12 078 and non-root kernel #49. Original partitions are not backed up automatically. Your device may fail to boot or lose data. Back up important files to a PC or another device first.\n\nExtract the Windows ZIP into a new folder and run Flash. Click “Force update”, select the R12 package and follow the prompts.\n\nFlash 1.5.0\nhttps://github.com/arkinu19/TB371FC-Flash/releases/tag/v1.5.0",
+        "ja": "TB371FC Flash 1.5.0 を公開しました。旧版をお使いの方も、新しいバージョンをダウンロードしてください。\n\nR5～R12 の各種導入環境と、バージョンが Unknown と表示される場合を想定しています。すべての環境ではテストできないため、実機での検証は完了していません。\n\nシステムとカーネルを R12 078 と非 root カーネル #49 に置き換えます。元のパーティションは自動でバックアップされません。起動できなくなったり、データが失われたりするおそれがあります。必ず事前に重要なデータを PC などにバックアップしてください。\n\nWindows 用 ZIP を新しいフォルダーに展開し、Flash を起動します。「強制更新」をクリックし、R12 パッケージを選択して画面の案内に従ってください。\n\nFlash 1.5.0\nhttps://github.com/arkinu19/TB371FC-Flash/releases/tag/v1.5.0",
+        "zh-CN": "TB371FC Flash 1.5.0 已发布。即使已安装旧版，也请重新下载新版本。\n\n本次更新考虑了 R5 至 R12 的多种安装环境，以及版本显示为 Unknown 的情况。由于无法逐一测试所有环境，实机验证尚未完成。\n\n强制更新将把系统和内核替换为 R12 078 和未获取 root 权限的 #49 内核。原始分区不会自动备份。设备可能无法启动，数据也可能丢失。请务必先将重要资料备份到电脑等其他设备。\n\n将 Windows 版 ZIP 解压到新文件夹，运行 Flash，点击“强制更新”，选择 R12 更新包并按屏幕提示操作。\n\nFlash 1.5.0\nhttps://github.com/arkinu19/TB371FC-Flash/releases/tag/v1.5.0",
+        "zh-TW": "TB371FC Flash 1.5.0 已發布。即使已安裝舊版，也請重新下載新版本。\n\n本次更新考量了 R5 至 R12 的多種安裝環境，以及版本顯示為 Unknown 的情況。由於無法逐一測試所有環境，尚未完成實機驗證。\n\n強制更新會將系統和核心替換為 R12 078 及未取得 root 權限的 #49 核心。原始分割區不會自動備份。裝置可能無法開機，也可能遺失資料。請務必先將重要資料備份到電腦等其他裝置。\n\n將 Windows 版 ZIP 解壓縮到新資料夾，執行 Flash，按一下「強制更新」，選擇 R12 更新套件並依畫面指示操作。\n\nFlash 1.5.0\nhttps://github.com/arkinu19/TB371FC-Flash/releases/tag/v1.5.0",
+        "vi": "TB371FC Flash 1.5.0 đã được phát hành. Hãy tải bản mới ngay cả khi bạn đã cài Flash.\n\nBản cập nhật được thiết kế cho nhiều cấu hình từ R5 đến R12, kể cả khi phiên bản hiển thị là Unknown. Do không thể thử mọi cấu hình, việc kiểm thử trên thiết bị thực vẫn chưa hoàn tất.\n\nHệ thống và nhân sẽ được thay bằng R12 078 và nhân #49 không root. Các phân vùng gốc không được tự động sao lưu. Thiết bị có thể không khởi động được hoặc bị mất dữ liệu. Hãy sao lưu dữ liệu quan trọng sang máy tính hoặc thiết bị khác trước khi tiếp tục.\n\nGiải nén tệp ZIP dành cho Windows vào thư mục mới và chạy Flash. Nhấn “Ép cập nhật”, chọn gói R12 rồi làm theo hướng dẫn trên màn hình.\n\nFlash 1.5.0\nhttps://github.com/arkinu19/TB371FC-Flash/releases/tag/v1.5.0",
+        "ru": "Вышла версия TB371FC Flash 1.5.0. Скачайте её, даже если у вас уже установлена предыдущая версия.\n\nОбновление рассчитано на разные конфигурации от R5 до R12, в том числе на устройства с версией Unknown. Проверить все конфигурации не удалось, поэтому испытания на реальных устройствах не завершены.\n\nСистема и ядро будут заменены на R12 078 и ядро #49 без root-доступа. Резервная копия исходных разделов автоматически не создаётся. Устройство может перестать загружаться, возможна потеря данных. Заранее сохраните важные файлы на компьютере или другом устройстве.\n\nРаспакуйте ZIP для Windows в новую папку и запустите Flash. Нажмите «Принуд. обн.», выберите пакет R12 и следуйте инструкциям на экране.\n\nFlash 1.5.0\nhttps://github.com/arkinu19/TB371FC-Flash/releases/tag/v1.5.0"
+      }
+    },
+    {
       "id": "pen-refresh-rate-120hz",
       "revision": 2,
       "published_at": "2026-12-21",
