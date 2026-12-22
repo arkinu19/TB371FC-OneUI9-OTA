@@ -4044,7 +4044,21 @@
           "image_url": ""
         }
       ]
+    },
+    "261221-GYCS": {
+      "reply": "I’m currently reviewing the logs you provided and will do my best to address the issue in the next patch. Thank you for your feedback!",
+      "image_url": "",
+      "replied_at": "2026-12-22 13:27:31",
+      "status": "답변 완료",
+      "history": [
+        {
+          "reply": "I’m currently reviewing the logs you provided and will do my best to address the issue in the next patch. Thank you for your feedback!",
+          "replied_at": "2026-12-22 13:27:31",
+          "status": "답변 완료",
+          "image_url": ""
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-22 13:27:22"
+  "updated_at": "2026-12-22 13:27:31"
 }
