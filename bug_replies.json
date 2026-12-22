@@ -4096,8 +4096,8 @@
     "261221-GYCS": {
       "reply": "The issue you reported will be addressed in the next patch. Please test it after the update, and if the issue persists, submit a new report. Thank you.",
       "image_url": "",
-      "replied_at": "2026-12-22 23:24:12",
-      "status": "답변 완료",
+      "replied_at": "2026-12-22 23:24:26",
+      "status": "closed",
       "history": [
         {
           "reply": "I’m currently reviewing the logs you provided and will do my best to address the issue in the next patch. Thank you for your feedback!",
@@ -4356,5 +4356,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-22 23:24:22"
+  "updated_at": "2026-12-22 23:24:26"
 }
