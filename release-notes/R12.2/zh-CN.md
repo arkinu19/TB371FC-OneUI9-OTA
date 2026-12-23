@@ -3,6 +3,7 @@
 - **在 R12 和 R12.1 上无法通过应用安装此更新。** 由于安装程序的错误，会提示 OTA 请求已过期。请在电脑上按以下步骤操作。
   1. 使用 [Flash 1.6.1](https://github.com/arkinu19/TB371FC-Flash/releases/tag/v1.6.1) 安装 [R12.2 EDL](https://github.com/arkinu19/TB371FC-OneUI9/releases/tag/oneui9-edl-r12.2)。
   2. 开机后，在软件更新中选择**重新下载最新版本**，再安装一次 R12.2 OTA。完成此步骤后，图库重制、充电限制和敲击唤醒的修复才会生效。
+- **如果安装 R12.2 EDL 后无法下载最新版本，** 请删除内部存储 OTA 文件夹中的 current_version.json 并重启。如果显示 R11.3 或更早版本，请不要删除，而应按照公告“安装 R12.2 EDL 后无法下载最新版本时的解决方法”操作。
 - **请根据最后一次安装的 EDL 选择方法。** 两种方法都不会恢复出厂设置，也不会写入用户数据区域。
   - R9.3、R10、R10 Flash、R11.1、R11.3、R12：[EDL 更新](https://github.com/arkinu19/TB371FC-OneUI9/releases/tag/oneui9-edl-r12.2)。当前内核会保留。
   - R4.3、R5、R7：[强制更新](https://github.com/arkinu19/TB371FC-OneUI9/releases/tag/oneui9-force-r12.2-k60)。内核将更换为 Nonroot v6（#60），并移除 Root。

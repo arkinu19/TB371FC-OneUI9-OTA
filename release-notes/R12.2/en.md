@@ -3,6 +3,7 @@
 - **You cannot install this update from the app on R12 or R12.1.** A bug in the installer reports that the OTA request has expired. Use a PC and follow these steps.
   1. Install [R12.2 EDL](https://github.com/arkinu19/TB371FC-OneUI9/releases/tag/oneui9-edl-r12.2) with [Flash 1.6.1](https://github.com/arkinu19/TB371FC-Flash/releases/tag/v1.6.1).
   2. After it starts, open Software update, choose to **download the latest version again**, and install the R12.2 OTA once more. Gallery Remaster and the charge limit and knock-on fixes need this step.
+- **If downloading the latest version is disabled after R12.2 EDL,** delete current_version.json from the OTA folder in internal storage and restart. If R11.3 or older is shown, do not delete it. Follow the notice “If downloading the latest version is disabled after the R12.2 EDL update” instead.
 - **Choose the method that matches the last EDL you installed.** Neither one is a factory reset, and neither writes to the user data area.
   - R9.3, R10, R10 Flash, R11.1, R11.3, R12: [EDL update](https://github.com/arkinu19/TB371FC-OneUI9/releases/tag/oneui9-edl-r12.2). Your current kernel is kept.
   - R4.3, R5, R7: [Force update](https://github.com/arkinu19/TB371FC-OneUI9/releases/tag/oneui9-force-r12.2-k60). The kernel is replaced with Nonroot v6 (#60) and root is removed.

@@ -3,6 +3,7 @@
 - **R12とR12.1では、アプリからこの更新をインストールできません。** インストーラーの不具合により、OTA要求の期限切れと表示されます。PCで次の手順を行ってください。
   1. [Flash 1.6.1](https://github.com/arkinu19/TB371FC-Flash/releases/tag/v1.6.1)で[R12.2 EDL](https://github.com/arkinu19/TB371FC-OneUI9/releases/tag/oneui9-edl-r12.2)を導入します。
   2. 起動後、ソフトウェア更新で**最新バージョンを再ダウンロード**し、R12.2 OTAをもう一度インストールします。ギャラリーのリマスター、充電制限、ノックオンの修正にはこの手順が必要です。
+- **R12.2 EDLの導入後に最新バージョンをダウンロードできない場合は、** 内部ストレージのOTAフォルダーにあるcurrent_version.jsonを削除して再起動してください。R11.3以前と表示される場合は削除せず、お知らせ“R12.2 EDL適用後に最新バージョンをダウンロードできない場合”の手順に従ってください。
 - **最後に導入したEDLに合う方法を選んでください。** どちらも初期化ではなく、ユーザーデータ領域には書き込みません。
   - R9.3、R10、R10 Flash、R11.1、R11.3、R12：[EDL更新](https://github.com/arkinu19/TB371FC-OneUI9/releases/tag/oneui9-edl-r12.2)。現在のカーネルは維持されます。
   - R4.3、R5、R7：[強制更新](https://github.com/arkinu19/TB371FC-OneUI9/releases/tag/oneui9-force-r12.2-k60)。カーネルはNonroot v6（#60）に置き換わり、rootは解除されます。

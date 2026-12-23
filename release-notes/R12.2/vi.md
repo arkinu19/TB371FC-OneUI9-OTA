@@ -3,6 +3,7 @@
 - **Không thể cài bản cập nhật này từ ứng dụng trên R12 và R12.1.** Do lỗi của trình cài đặt, máy báo yêu cầu OTA đã hết hạn. Hãy dùng PC và làm theo các bước sau.
   1. Cài [R12.2 EDL](https://github.com/arkinu19/TB371FC-OneUI9/releases/tag/oneui9-edl-r12.2) bằng [Flash 1.6.1](https://github.com/arkinu19/TB371FC-Flash/releases/tag/v1.6.1).
   2. Sau khi máy khởi động, mở Cập nhật phần mềm, chọn **tải lại phiên bản mới nhất** và cài R12.2 OTA thêm một lần. Tính năng Remaster của Thư viện và các bản sửa giới hạn sạc, gõ để bật màn hình cần bước này.
+- **Nếu không tải được phiên bản mới nhất sau khi cài R12.2 EDL,** hãy xóa current_version.json trong thư mục OTA ở bộ nhớ trong rồi khởi động lại. Nếu hiển thị R11.3 trở về trước, đừng xóa mà hãy làm theo thông báo “Khi không tải được phiên bản mới nhất sau khi cài R12.2 EDL”.
 - **Chọn cách phù hợp với bản EDL bạn cài gần nhất.** Cả hai cách đều không khôi phục cài đặt gốc và không ghi vào vùng dữ liệu người dùng.
   - R9.3, R10, R10 Flash, R11.1, R11.3, R12: [Cập nhật EDL](https://github.com/arkinu19/TB371FC-OneUI9/releases/tag/oneui9-edl-r12.2). Nhân hiện tại được giữ nguyên.
   - R4.3, R5, R7: [Ép cập nhật](https://github.com/arkinu19/TB371FC-OneUI9/releases/tag/oneui9-force-r12.2-k60). Nhân được thay bằng Nonroot v6 (#60) và root bị gỡ.

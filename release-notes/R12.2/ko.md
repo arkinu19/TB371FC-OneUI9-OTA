@@ -3,6 +3,7 @@
 - **R12와 R12.1에서는 앱으로 이 업데이트를 설치할 수 없습니다.** 설치기 오류로 "OTA 요청이 만료되었습니다"가 표시됩니다. PC에서 아래 순서로 진행하세요.
   1. [Flash 1.6.1](https://github.com/arkinu19/TB371FC-Flash/releases/tag/v1.6.1)로 [R12.2 EDL](https://github.com/arkinu19/TB371FC-OneUI9/releases/tag/oneui9-edl-r12.2)을 설치합니다.
   2. 부팅한 뒤 소프트웨어 업데이트 → **최신 버전 다시 다운로드**로 R12.2 OTA를 한 번 더 설치합니다. 이 과정까지 마쳐야 갤러리 리마스터, 충전 제한, 노크온 수정이 적용됩니다.
+- **R12.2 EDL 설치 후 최신 버전 다운로드가 비활성화되어 있다면** 내장 저장공간의 OTA 폴더에서 current_version.json을 삭제하고 재부팅하세요. R11.3 이하로 표시되면 삭제하지 말고 공지사항의 “R12.2 EDL 패치 후 최신 버전 다운로드가 비활성화되는 경우” 안내를 따르세요.
 - **마지막으로 설치한 EDL에 맞는 방법을 선택하세요.** 두 방법 모두 전체 초기화가 아니며 사용자 데이터 영역에는 쓰지 않습니다.
   - R9.3, R10, R10 Flash, R11.1, R11.3, R12: [업데이트 EDL](https://github.com/arkinu19/TB371FC-OneUI9/releases/tag/oneui9-edl-r12.2). 현재 커널이 유지됩니다.
   - R4.3, R5, R7: [강제 업데이트](https://github.com/arkinu19/TB371FC-OneUI9/releases/tag/oneui9-force-r12.2-k60). 커널이 비루팅 v6(#60)으로 바뀌며 루팅이 해제됩니다.
