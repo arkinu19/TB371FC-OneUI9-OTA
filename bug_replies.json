@@ -4364,8 +4364,8 @@
     "261223-PTZ9": {
       "reply": "Thank you for the detailed bug report. I’ll include the fix in the next patch.",
       "image_url": "",
-      "replied_at": "2026-12-23 04:01:45",
-      "status": "답변 완료",
+      "replied_at": "2026-12-23 10:47:38",
+      "status": "closed",
       "history": [
         {
           "reply": "Thank you for the detailed bug report. I’ll include the fix in the next patch.",
@@ -4376,5 +4376,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-23 10:43:54"
+  "updated_at": "2026-12-23 10:47:38"
 }
