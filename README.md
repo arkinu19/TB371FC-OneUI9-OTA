@@ -17,19 +17,19 @@ Lenovo Xiaoxin Pad Pro 12.7 (2023) **TB371FC**에 설치된 비공식 One UI 9.0
 2. 중간 버전을 건너뛰고 최신 누적판을 바로 설치할 수 있습니다. 대상 버전과 배터리 잔량을 확인하고, 설치와 재부팅이 끝날 때까지 전원을 끄지 마세요.
 3. 부팅 후 설치 버전을 확인하세요. R8.2부터는 업데이트 앱에서 [버전별 기준](patch-catalogs)과 설치된 패치 상태를 비교할 수 있습니다.
 
-## R11.1 · v29
+## R13 · v36
 
-현재 공개된 최신 OTA는 [R11.1](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v29)입니다. 더 높은 버전이 이미 설치돼 있다면 이 파일로 다운그레이드하지 마세요.
+현재 공개된 최신 OTA는 [R13](https://github.com/arkinu19/TB371FC-OneUI9-OTA/releases/tag/v36)입니다. 더 높은 버전이 이미 설치돼 있다면 이 파일로 다운그레이드하지 마세요.
 
 ## 수동 다운로드와 검증
 
-릴리스의 **Assets**에서 `TB371FC_OneUI9.0_R11.1_v29_DEX_OTA.zip`을 받으세요. GitHub의 **Source code** 압축 파일은 설치용으로 사용할 수 없습니다. 다운로드 폴더에서 PowerShell로 확인하세요.
+릴리스의 **Assets**에서 `TB371FC_OneUI9.0_R13_v36_OTA.zip`을 받으세요. GitHub의 **Source code** 압축 파일은 설치용으로 사용할 수 없습니다. 다운로드 폴더에서 PowerShell로 확인하세요.
 
 ```powershell
-Get-FileHash .\TB371FC_OneUI9.0_R11.1_v29_DEX_OTA.zip -Algorithm SHA256
+Get-FileHash .\TB371FC_OneUI9.0_R13_v36_OTA.zip -Algorithm SHA256
 ```
 
-v29 ZIP의 SHA-256은 `c80319c168d746392be4e5db7bca5d8961bdb2764fe6856a7e571e00f085a1b9`입니다. 값이 다르면 설치를 중단하세요.
+v36 ZIP의 SHA-256은 `5095bf3a3c4650e0e52798bf91971855390daa0a1b9909442fae52b7f5ca086c`입니다. 값이 다르면 설치를 중단하세요.
 
 ## 문제 신고
 
