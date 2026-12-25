@@ -4526,9 +4526,9 @@
       ]
     },
     "261225-X7CD": {
-      "reply": "play integrity 는 아닙니다",
+      "reply": "네 괜찮습니다",
       "image_url": "",
-      "replied_at": "2026-12-25 17:09:30",
+      "replied_at": "2026-12-25 17:15:31",
       "status": "답변 완료",
       "history": [
         {
@@ -4560,9 +4560,15 @@
           "replied_at": "2026-12-25 17:09:30",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "네 괜찮습니다",
+          "replied_at": "2026-12-25 17:15:31",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-25 17:09:30"
+  "updated_at": "2026-12-25 17:15:31"
 }
