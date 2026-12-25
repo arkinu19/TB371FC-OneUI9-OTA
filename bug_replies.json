@@ -4486,9 +4486,9 @@
       ]
     },
     "261225-9EWR": {
-      "reply": "Vui lòng trả lời các câu hỏi sau:\n1. Bạn có sử dụng công cụ Flash phiên bản 2.0.2 không?\n2. Bạn đã thử cập nhật bằng tính năng cập nhật cưỡng chế (Force Update) chưa?",
+      "reply": "Cảm ơn bạn đã xác nhận.",
       "image_url": "",
-      "replied_at": "2026-12-25 13:27:20",
+      "replied_at": "2026-12-25 16:30:54",
       "status": "답변 완료",
       "history": [
         {
@@ -4502,9 +4502,15 @@
           "replied_at": "2026-12-25 13:27:20",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "Cảm ơn bạn đã xác nhận.",
+          "replied_at": "2026-12-25 16:30:54",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-25 13:35:48"
+  "updated_at": "2026-12-25 16:30:54"
 }
