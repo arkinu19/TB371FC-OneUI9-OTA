@@ -4532,9 +4532,9 @@
       ]
     },
     "261225-X7CD": {
-      "reply": "보안관련 패치인데 제 기기가 보안이 깨져서요",
+      "reply": "앱 이름은 Play integrity API Checker 입니다",
       "image_url": "",
-      "replied_at": "2026-12-25 17:53:32",
+      "replied_at": "2026-12-25 17:55:00",
       "status": "답변 완료",
       "history": [
         {
@@ -4620,6 +4620,12 @@
           "replied_at": "2026-12-25 17:53:32",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "앱 이름은 Play integrity API Checker 입니다",
+          "replied_at": "2026-12-25 17:55:00",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     },
@@ -4638,5 +4644,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-25 17:53:32"
+  "updated_at": "2026-12-25 17:55:00"
 }
