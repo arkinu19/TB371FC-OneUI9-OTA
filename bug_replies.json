@@ -3384,8 +3384,8 @@
     "261218-PERP": {
       "reply": "Could you please explain why you want to install the Google Play security update?\n\nI considered including support for Google Play security updates in a previous release. However, I decided not to include it because rolling back after an update is difficult, and any potential issues caused by security updates are difficult to predict.",
       "image_url": "",
-      "replied_at": "2026-12-19 00:19:38",
-      "status": "답변 완료",
+      "replied_at": "2026-12-25 17:21:49",
+      "status": "closed",
       "history": [
         {
           "reply": "Could you please explain why you want to install the Google Play security update?\n\nI considered including support for Google Play security updates in a previous release. However, I decided not to include it because rolling back after an update is difficult, and any potential issues caused by security updates are difficult to predict.",
@@ -4596,5 +4596,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-25 17:21:32"
+  "updated_at": "2026-12-25 17:21:49"
 }
