@@ -4532,9 +4532,9 @@
       ]
     },
     "261225-X7CD": {
-      "reply": "테스트 업데이트에서 integrity 1.2 설치하시고",
+      "reply": "플레이 스토어에서 integrity api test 앱 설치하신다음에",
       "image_url": "",
-      "replied_at": "2026-12-25 17:52:34",
+      "replied_at": "2026-12-25 17:52:52",
       "status": "답변 완료",
       "history": [
         {
@@ -4596,6 +4596,12 @@
           "replied_at": "2026-12-25 17:52:34",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "플레이 스토어에서 integrity api test 앱 설치하신다음에",
+          "replied_at": "2026-12-25 17:52:52",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     },
@@ -4614,5 +4620,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-25 17:52:34"
+  "updated_at": "2026-12-25 17:52:52"
 }
