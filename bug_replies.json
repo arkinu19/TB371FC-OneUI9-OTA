@@ -4472,7 +4472,21 @@
           "image_url": ""
         }
       ]
+    },
+    "261225-9EWR": {
+      "reply": "Máy của bạn không bị hỏng. Flash đã dừng trước khi ghi, nên chưa có dữ liệu nào bị thay đổi.\n\nNguyên nhân: hệ thống trên máy không khớp với gói R13 EDL Delta. Gói này chỉ hỗ trợ máy có bản EDL cài gần nhất là R9.3, R10, R11.1, R11.3, R12 (078) hoặc R12.2 (093). Phiên bản hiển thị sau khi cập nhật OTA có thể khác với bản EDL gốc.\n\nCách khắc phục:\n\nGiữ nút nguồn khoảng 10–20 giây để thoát chế độ 9008 và khởi động lại máy.\nNếu máy đang ở R12.2, không cần dùng PC: vào Cập nhật phần mềm → Kiểm tra bản cập nhật.\nNếu bản EDL cài gần nhất là R4.3, R5 hoặc R7: sao lưu dữ liệu, rồi tải Flash 2.0.2 và giải nén toàn bộ vào thư mục mới: https://github.com/arkinu19/TB371FC-Flash/releases/latest\nTrong Flash 2.0.2, chọn Buộc cập nhật → gói R13 + #64. Không dùng nút \"Ép cập nhật\" của bản 1.6.1.\nSau khi máy khởi động, vào Cập nhật phần mềm, tải lại phiên bản mới nhất và cài OTA R13 một lần.\n\nLưu ý: gói buộc cập nhật R13 mới chỉ được kiểm tra trên PC, chưa thử trên máy thật. Máy có thể không khởi động được hoặc mất dữ liệu, và root sẽ bị gỡ. Không rút cáp USB khi đang ghi.\n\nNếu bạn không chắc, hãy cho biết bản EDL cài gần nhất và phiên bản đang hiển thị trên máy trước khi tiếp tục.",
+      "image_url": "",
+      "replied_at": "2026-12-25 13:14:03",
+      "status": "답변 완료",
+      "history": [
+        {
+          "reply": "Máy của bạn không bị hỏng. Flash đã dừng trước khi ghi, nên chưa có dữ liệu nào bị thay đổi.\n\nNguyên nhân: hệ thống trên máy không khớp với gói R13 EDL Delta. Gói này chỉ hỗ trợ máy có bản EDL cài gần nhất là R9.3, R10, R11.1, R11.3, R12 (078) hoặc R12.2 (093). Phiên bản hiển thị sau khi cập nhật OTA có thể khác với bản EDL gốc.\n\nCách khắc phục:\n\nGiữ nút nguồn khoảng 10–20 giây để thoát chế độ 9008 và khởi động lại máy.\nNếu máy đang ở R12.2, không cần dùng PC: vào Cập nhật phần mềm → Kiểm tra bản cập nhật.\nNếu bản EDL cài gần nhất là R4.3, R5 hoặc R7: sao lưu dữ liệu, rồi tải Flash 2.0.2 và giải nén toàn bộ vào thư mục mới: https://github.com/arkinu19/TB371FC-Flash/releases/latest\nTrong Flash 2.0.2, chọn Buộc cập nhật → gói R13 + #64. Không dùng nút \"Ép cập nhật\" của bản 1.6.1.\nSau khi máy khởi động, vào Cập nhật phần mềm, tải lại phiên bản mới nhất và cài OTA R13 một lần.\n\nLưu ý: gói buộc cập nhật R13 mới chỉ được kiểm tra trên PC, chưa thử trên máy thật. Máy có thể không khởi động được hoặc mất dữ liệu, và root sẽ bị gỡ. Không rút cáp USB khi đang ghi.\n\nNếu bạn không chắc, hãy cho biết bản EDL cài gần nhất và phiên bản đang hiển thị trên máy trước khi tiếp tục.",
+          "replied_at": "2026-12-25 13:14:03",
+          "status": "답변 완료",
+          "image_url": ""
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-25 13:01:45"
+  "updated_at": "2026-12-25 13:14:03"
 }
