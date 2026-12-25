@@ -4584,8 +4584,8 @@
     "261225-FMTX": {
       "reply": "Samsung Pass không hoạt động là điều bình thường và không thể khắc phục được, vì đây là ứng dụng phụ thuộc vào phần cứng bảo mật Samsung Knox.",
       "image_url": "",
-      "replied_at": "2026-12-25 17:18:30",
-      "status": "답변 완료",
+      "replied_at": "2026-12-25 17:21:32",
+      "status": "closed",
       "history": [
         {
           "reply": "Samsung Pass không hoạt động là điều bình thường và không thể khắc phục được, vì đây là ứng dụng phụ thuộc vào phần cứng bảo mật Samsung Knox.",
@@ -4596,5 +4596,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-25 17:18:30"
+  "updated_at": "2026-12-25 17:21:32"
 }
