@@ -4686,9 +4686,9 @@
       ]
     },
     "261226-W4N9": {
-      "reply": "Vui lòng đính kèm nhật ký chẩn đoán thiết bị.\n\nHãy bật tính năng ghi nhật ký chẩn đoán thiết bị, sau đó thử kết nối Second Screen. Sau khi thử kết nối, hãy dừng ghi và đính kèm tệp nhật ký.",
+      "reply": "Khi kết nối Second Screen, bạn có sử dụng ứng dụng Samsung Second Screen trên PC không?",
       "image_url": "",
-      "replied_at": "2026-12-26 12:55:39",
+      "replied_at": "2026-12-26 14:35:24",
       "status": "답변 완료",
       "history": [
         {
@@ -4744,6 +4744,12 @@
           "replied_at": "2026-12-26 12:55:39",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "Khi kết nối Second Screen, bạn có sử dụng ứng dụng Samsung Second Screen trên PC không?",
+          "replied_at": "2026-12-26 14:35:24",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     },
@@ -4766,5 +4772,5 @@
       "history": []
     }
   },
-  "updated_at": "2026-12-26 13:22:03"
+  "updated_at": "2026-12-26 14:35:24"
 }
