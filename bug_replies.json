@@ -4686,9 +4686,9 @@
       ]
     },
     "261226-W4N9": {
-      "reply": "Khi kết nối Second Screen, bạn có sử dụng ứng dụng Samsung Second Screen trên PC không?",
+      "reply": "Bạn vui lòng gỡ bản vá cũ trước nhé.\n\nOTA → Cài đặt cập nhật → Bản vá riêng lẻ → Samsung AI, Bixby, Dialpad and Screenshot Fixes 1.0 → Gỡ.\n\nSau khi máy khởi động lại, hãy vào mục cập nhật OTA thử nghiệm và cài “Palm Swipe Capture and Bixby Voice Fixes 1.0”.\n\nNhờ bạn kiểm tra tính năng vuốt cạnh bàn tay để chụp màn hình và nhận diện giọng nói tiếng Việt của Bixby, rồi phản hồi giúp mình nhé.\n\nLỗi Second Screen hiện vẫn chưa được khắc phục. Cảm ơn bạn!",
       "image_url": "",
-      "replied_at": "2026-12-26 14:35:24",
+      "replied_at": "2026-12-26 15:02:48",
       "status": "답변 완료",
       "history": [
         {
@@ -4750,6 +4750,12 @@
           "replied_at": "2026-12-26 14:35:24",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "Bạn vui lòng gỡ bản vá cũ trước nhé.\n\nOTA → Cài đặt cập nhật → Bản vá riêng lẻ → Samsung AI, Bixby, Dialpad and Screenshot Fixes 1.0 → Gỡ.\n\nSau khi máy khởi động lại, hãy vào mục cập nhật OTA thử nghiệm và cài “Palm Swipe Capture and Bixby Voice Fixes 1.0”.\n\nNhờ bạn kiểm tra tính năng vuốt cạnh bàn tay để chụp màn hình và nhận diện giọng nói tiếng Việt của Bixby, rồi phản hồi giúp mình nhé.\n\nLỗi Second Screen hiện vẫn chưa được khắc phục. Cảm ơn bạn!",
+          "replied_at": "2026-12-26 15:02:48",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     },
@@ -4772,5 +4778,5 @@
       "history": []
     }
   },
-  "updated_at": "2026-12-26 14:35:24"
+  "updated_at": "2026-12-26 15:02:48"
 }
