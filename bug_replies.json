@@ -4680,9 +4680,9 @@
       ]
     },
     "261226-W4N9": {
-      "reply": "Vui lòng giữ nguyên giá trị CSC hiện tại và chỉ thay đổi giá trị ISO sang Việt Nam, sau đó thử lại.",
+      "reply": "Vui lòng cho biết vấn đề đã được giải quyết hay chưa.",
       "image_url": "",
-      "replied_at": "2026-12-26 11:16:53",
+      "replied_at": "2026-12-26 11:33:07",
       "status": "답변 완료",
       "history": [
         {
@@ -4696,9 +4696,15 @@
           "replied_at": "2026-12-26 11:16:53",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "Vui lòng cho biết vấn đề đã được giải quyết hay chưa.",
+          "replied_at": "2026-12-26 11:33:07",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-26 11:16:53"
+  "updated_at": "2026-12-26 11:33:07"
 }
