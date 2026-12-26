@@ -4686,9 +4686,9 @@
       ]
     },
     "261226-W4N9": {
-      "reply": "Vui lòng đặt thời gian chờ (Timeout) trong tùy chọn Smart View thành 30 giây, sau đó thử kết nối lại.",
+      "reply": "Vui lòng đính kèm nhật ký chẩn đoán thiết bị.\n\nHãy bật tính năng ghi nhật ký chẩn đoán thiết bị, sau đó thử kết nối Second Screen. Sau khi thử kết nối, hãy dừng ghi và đính kèm tệp nhật ký.",
       "image_url": "",
-      "replied_at": "2026-12-26 12:39:18",
+      "replied_at": "2026-12-26 12:55:39",
       "status": "답변 완료",
       "history": [
         {
@@ -4738,9 +4738,15 @@
           "replied_at": "2026-12-26 12:39:18",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "Vui lòng đính kèm nhật ký chẩn đoán thiết bị.\n\nHãy bật tính năng ghi nhật ký chẩn đoán thiết bị, sau đó thử kết nối Second Screen. Sau khi thử kết nối, hãy dừng ghi và đính kèm tệp nhật ký.",
+          "replied_at": "2026-12-26 12:55:39",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-26 12:39:18"
+  "updated_at": "2026-12-26 12:55:39"
 }
