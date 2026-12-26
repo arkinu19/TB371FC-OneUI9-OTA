@@ -4686,9 +4686,9 @@
       ]
     },
     "261226-W4N9": {
-      "reply": "Cảm ơn bạn! Bản vá thử nghiệm R13 v36 gồm 4 thay đổi sau.\n\n• Samsung Internet – bổ sung mã quốc gia còn thiếu cho tính năng tóm tắt.\n• Bixby – tự bổ sung CSC/ISO Việt Nam khi thiếu.\n• Điện thoại – giảm khoảng trống và tránh che chữ khi mở bàn phím số ở chế độ ngang.\n• Chụp màn hình – cải thiện nhận diện vuốt cạnh bàn tay. Phím tắt vẫn là Nguồn + Giảm âm lượng.\n\nChưa thử trên máy thật. Hãy sao lưu dữ liệu và gỡ Play Integrity 1.2 nếu đã cài (“Cài đặt cập nhật” → “Bản vá riêng lẻ”).\n\nMở OTA → “Xem bản cập nhật thử nghiệm” → “Samsung AI, Bixby, Dialpad and Screenshot Fixes 1.0” → “Cài đặt”. Chờ phê duyệt và tải xong, rồi xác nhận cài đặt và để máy khởi động lại.\n\nVui lòng báo lại kết quả từng mục tại đây. Nếu còn lỗi, hãy gửi nhật ký mới. Cảm ơn bạn!",
+      "reply": "Bạn đang nói đến tính năng AirDrop phải không?",
       "image_url": "",
-      "replied_at": "2026-12-26 12:16:58",
+      "replied_at": "2026-12-26 12:33:15",
       "status": "답변 완료",
       "history": [
         {
@@ -4720,9 +4720,15 @@
           "replied_at": "2026-12-26 12:16:58",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "Bạn đang nói đến tính năng AirDrop phải không?",
+          "replied_at": "2026-12-26 12:33:15",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-26 12:16:58"
+  "updated_at": "2026-12-26 12:33:15"
 }
