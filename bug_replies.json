@@ -4686,9 +4686,9 @@
       ]
     },
     "261226-W4N9": {
-      "reply": "Bạn đang nói đến tính năng AirDrop phải không?",
+      "reply": "Tôi đã triển khai thành công tính năng AirDrop, nhưng do còn nhiều vấn đề nên hiện tại tôi không có kế hoạch bổ sung tính năng này.\n- Khi sử dụng AirDrop, cần phải tắt Wi-Fi.\n- Nếu muốn sử dụng AirDrop và Wi-Fi đồng thời, bộ định tuyến Wi-Fi bắt buộc phải sử dụng kênh 149 trên băng tần 5 GHz.\n- Khi sử dụng đồng thời, tốc độ Wi-Fi và tốc độ truyền dữ liệu đều giảm khoảng 1/3.\nĐây là giới hạn về phần cứng, không phải vấn đề về triển khai phần mềm.",
       "image_url": "",
-      "replied_at": "2026-12-26 12:33:15",
+      "replied_at": "2026-12-26 12:36:00",
       "status": "답변 완료",
       "history": [
         {
@@ -4726,9 +4726,15 @@
           "replied_at": "2026-12-26 12:33:15",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "Tôi đã triển khai thành công tính năng AirDrop, nhưng do còn nhiều vấn đề nên hiện tại tôi không có kế hoạch bổ sung tính năng này.\n- Khi sử dụng AirDrop, cần phải tắt Wi-Fi.\n- Nếu muốn sử dụng AirDrop và Wi-Fi đồng thời, bộ định tuyến Wi-Fi bắt buộc phải sử dụng kênh 149 trên băng tần 5 GHz.\n- Khi sử dụng đồng thời, tốc độ Wi-Fi và tốc độ truyền dữ liệu đều giảm khoảng 1/3.\nĐây là giới hạn về phần cứng, không phải vấn đề về triển khai phần mềm.",
+          "replied_at": "2026-12-26 12:36:00",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-26 12:33:15"
+  "updated_at": "2026-12-26 12:36:00"
 }
