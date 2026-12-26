@@ -4678,7 +4678,21 @@
           "image_url": ""
         }
       ]
+    },
+    "261226-W4N9": {
+      "reply": "Vui lòng vào Cài đặt thiết bị → ISO CSC và thử thay đổi quốc gia.",
+      "image_url": "",
+      "replied_at": "2026-12-26 11:06:54",
+      "status": "답변 완료",
+      "history": [
+        {
+          "reply": "Vui lòng vào Cài đặt thiết bị → ISO CSC và thử thay đổi quốc gia.",
+          "replied_at": "2026-12-26 11:06:54",
+          "status": "답변 완료",
+          "image_url": ""
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-26 08:02:10"
+  "updated_at": "2026-12-26 11:06:54"
 }
