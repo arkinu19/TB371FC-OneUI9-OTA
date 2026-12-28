@@ -5072,7 +5072,21 @@
           "image_url": ""
         }
       ]
+    },
+    "261223-92UB": {
+      "reply": "R14 版本已加入 Play Integrity 测试补丁。\n\n请进行完整性验证，并反馈测试结果，谢谢。",
+      "image_url": "",
+      "replied_at": "2026-12-28 21:38:00",
+      "status": "답변 완료",
+      "history": [
+        {
+          "reply": "R14 版本已加入 Play Integrity 测试补丁。\n\n请进行完整性验证，并反馈测试结果，谢谢。",
+          "replied_at": "2026-12-28 21:38:00",
+          "status": "답변 완료",
+          "image_url": ""
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-28 21:33:38"
+  "updated_at": "2026-12-28 21:38:00"
 }
