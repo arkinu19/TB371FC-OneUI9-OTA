@@ -5058,7 +5058,21 @@
           "image_url": ""
         }
       ]
+    },
+    "261227-7FGS": {
+      "reply": "Nội dung bạn báo cáo đã được xử lý trong R14. Vui lòng sử dụng thử và gửi báo cáo mới nếu vấn đề vẫn còn tồn tại. Xin cảm ơn.",
+      "image_url": "",
+      "replied_at": "2026-12-28 21:33:32",
+      "status": "답변 완료",
+      "history": [
+        {
+          "reply": "Nội dung bạn báo cáo đã được xử lý trong R14. Vui lòng sử dụng thử và gửi báo cáo mới nếu vấn đề vẫn còn tồn tại. Xin cảm ơn.",
+          "replied_at": "2026-12-28 21:33:32",
+          "status": "답변 완료",
+          "image_url": ""
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-28 21:33:25"
+  "updated_at": "2026-12-28 21:33:32"
 }
