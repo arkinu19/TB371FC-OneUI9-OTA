@@ -5106,9 +5106,9 @@
       ]
     },
     "261228-7JD8": {
-      "reply": "혹시 KSU 사용중이신가요?",
+      "reply": "설정 -> 애플리케이션에서\nGoogle Play 와 Google Play Service 둘다 데이터 제거하신뒤에 다시 검증해보시겠어요?",
       "image_url": "",
-      "replied_at": "2026-12-28 22:22:52",
+      "replied_at": "2026-12-28 22:23:33",
       "status": "답변 완료",
       "history": [
         {
@@ -5152,9 +5152,15 @@
           "replied_at": "2026-12-28 22:22:52",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "설정 -> 애플리케이션에서\nGoogle Play 와 Google Play Service 둘다 데이터 제거하신뒤에 다시 검증해보시겠어요?",
+          "replied_at": "2026-12-28 22:23:33",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-28 22:22:52"
+  "updated_at": "2026-12-28 22:23:33"
 }
