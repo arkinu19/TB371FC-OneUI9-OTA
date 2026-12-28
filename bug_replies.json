@@ -5162,9 +5162,9 @@
       ]
     },
     "261228-XN8D": {
-      "reply": "기본적으로 안드로이드 17에서는 32비트 어플 지원이 안되는게 기본입니다",
-      "image_url": "",
-      "replied_at": "2026-12-28 22:24:14",
+      "reply": "(사진 첨부)",
+      "image_url": "https://cdn.discordapp.com/attachments/1587098191457951854/1587099040187818234/image.png?ex=6b33b4aa&is=6b32632a&hm=8b53afbcf7e941c26f65015f927518e0bf293dd33e57c5aa9a47e141494e0ac7&",
+      "replied_at": "2026-12-28 22:24:59",
       "status": "답변 완료",
       "history": [
         {
@@ -5172,9 +5172,15 @@
           "replied_at": "2026-12-28 22:24:14",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "",
+          "replied_at": "2026-12-28 22:24:59",
+          "status": "답변 완료",
+          "image_url": "https://cdn.discordapp.com/attachments/1587098191457951854/1587099040187818234/image.png?ex=6b33b4aa&is=6b32632a&hm=8b53afbcf7e941c26f65015f927518e0bf293dd33e57c5aa9a47e141494e0ac7&"
         }
       ]
     }
   },
-  "updated_at": "2026-12-28 22:24:14"
+  "updated_at": "2026-12-28 22:24:59"
 }
