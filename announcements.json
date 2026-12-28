@@ -1,6 +1,31 @@
 {
   "announcements": [
     {
+      "id": "r14-selinux-hotfix-notice",
+      "revision": 7,
+      "published_at": "2026-12-28",
+      "title": "R14 업데이트 후 일부 기능 미작동 안내",
+      "body": "R14에서 SELinux Enforcing 보안 정책 업데이트 이후 아래 기능이 작동하지 않는 문제가 발생했습니다.\n현재 핫픽스 패치를 준비하고 있으며, 빠른 시일 내에 패치를 업로드하겠습니다.\n\n- 카메라 → 얼굴 HAL 통신 ❌\n- LDAC DB 폴더 감시 ❌\n- LDAC 이력 파일 생성 ❌\n- 스피커 I²C 제어 ❌\n- 성능 서비스 부스트 쓰기 ❌",
+      "title_i18n": {
+        "ko": "R14 업데이트 후 일부 기능 미작동 안내",
+        "en": "Notice on some features not working after the R14 update",
+        "ja": "R14更新後の一部機能不具合に関するお知らせ",
+        "zh-CN": "关于 R14 更新后部分功能无法正常工作的公告",
+        "zh-TW": "關於 R14 更新後部分功能無法正常運作的公告",
+        "vi": "Thông báo về lỗi một số tính năng không hoạt động sau bản cập nhật R14",
+        "ru": "Уведомление о неработоспособности некоторых функций после обновления R14"
+      },
+      "body_i18n": {
+        "ko": "R14에서 SELinux Enforcing 보안 정책 업데이트 이후 아래 기능이 작동하지 않는 문제가 발생했습니다.\n현재 핫픽스 패치를 준비하고 있으며, 빠른 시일 내에 패치를 업로드하겠습니다.\n\n- 카메라 → 얼굴 HAL 통신 ❌\n- LDAC DB 폴더 감시 ❌\n- LDAC 이력 파일 생성 ❌\n- 스피커 I²C 제어 ❌\n- 성능 서비스 부스트 쓰기 ❌",
+        "en": "After the SELinux Enforcing security policy update in R14, an issue occurred where the following features do not work.\nA hotfix patch is currently in preparation and will be uploaded as soon as possible.\n\n- Camera → Face HAL communication ❌\n- LDAC DB folder monitoring ❌\n- LDAC history file creation ❌\n- Speaker I²C control ❌\n- Performance service boost write ❌",
+        "ja": "R14におけるSELinux Enforcingセキュリティポリシーの更新以降、以下の機能が動作しない問題が発生しています。\n現在ホットフィックスパッチを準備しており、近日中にパッチをアップロードする予定です。\n\n- カメラ → 顔認証HAL通信 ❌\n- LDAC DBフォルダー監視 ❌\n- LDAC履歴ファイル作成 ❌\n- スピーカーI²C制御 ❌\n- パフォーマンスサービスのブースト書き込み ❌",
+        "zh-CN": "在 R14 更新 SELinux Enforcing 安全策略后，出现了以下功能无法正常工作的问题。\n目前正在准备热修复补丁，我们将尽快上传该补丁。\n\n- 相机 → 人脸 HAL 通信 ❌\n- LDAC DB 文件夹监控 ❌\n- LDAC 历史记录文件创建 ❌\n- 扬声器 I²C 控制 ❌\n- 性能服务加速写入 ❌",
+        "zh-TW": "在 R14 更新 SELinux Enforcing 安全政策後，出現了以下功能無法正常運作的問題。\n目前正在準備熱修復修補程式，我們將盡快上傳該修補程式。\n\n- 相機 → 臉部 HAL 通訊 ❌\n- LDAC DB 資料夾監控 ❌\n- LDAC 歷史記錄檔案建立 ❌\n- 揚聲器 I²C 控制 ❌\n- 效能服務加速寫入 ❌",
+        "vi": "Sau khi cập nhật chính sách bảo mật SELinux Enforcing trên R14, đã xảy ra sự cố khiến các tính năng sau không hoạt động.\nBản vá nóng (hotfix) hiện đang được chuẩn bị và sẽ được tải lên trong thời gian sớm nhất.\n\n- Giao tiếp Camera → Face HAL ❌\n- Giám sát thư mục LDAC DB ❌\n- Tạo tệp lịch sử LDAC ❌\n- Điều khiển I²C loa ❌\n- Ghi tăng tốc dịch vụ hiệu năng ❌",
+        "ru": "После обновления политики безопасности SELinux Enforcing в R14 возникла проблема, из-за которой перечисленные ниже функции не работают.\nСейчас готовится срочный патч (hotfix), и мы загрузим его в ближайшее время.\n\n- Связь камеры → Face HAL ❌\n- Отслеживание папки LDAC DB ❌\n- Создание файла истории LDAC ❌\n- Управление динамиком по I²C ❌\n- Запись ускорения службы производительности ❌"
+      }
+    },
+    {
       "id": "r13-edl-update",
       "revision": 6,
       "published_at": "2026-12-25",
