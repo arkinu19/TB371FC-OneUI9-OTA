@@ -5168,9 +5168,9 @@
       ]
     },
     "261228-XN8D": {
-      "reply": "(사진 첨부)",
-      "image_url": "https://cdn.discordapp.com/attachments/1587098191457951854/1587099040187818234/image.png?ex=6b33b4aa&is=6b32632a&hm=8b53afbcf7e941c26f65015f927518e0bf293dd33e57c5aa9a47e141494e0ac7&",
-      "replied_at": "2026-12-28 22:24:59",
+      "reply": "설치하시려는 apk 파일 첨부해주시면 확인해보겠습니다",
+      "image_url": "",
+      "replied_at": "2026-12-28 22:30:38",
       "status": "답변 완료",
       "history": [
         {
@@ -5184,9 +5184,15 @@
           "replied_at": "2026-12-28 22:24:59",
           "status": "답변 완료",
           "image_url": "https://cdn.discordapp.com/attachments/1587098191457951854/1587099040187818234/image.png?ex=6b33b4aa&is=6b32632a&hm=8b53afbcf7e941c26f65015f927518e0bf293dd33e57c5aa9a47e141494e0ac7&"
+        },
+        {
+          "reply": "설치하시려는 apk 파일 첨부해주시면 확인해보겠습니다",
+          "replied_at": "2026-12-28 22:30:38",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-28 22:28:17"
+  "updated_at": "2026-12-28 22:30:38"
 }
