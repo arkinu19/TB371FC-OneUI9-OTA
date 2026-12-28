@@ -5106,9 +5106,9 @@
       ]
     },
     "261228-7JD8": {
-      "reply": "글이 번역투같아서 외국인인줄 알았네요",
+      "reply": "https://github.com/vvb2060/KeyAttestation/releases",
       "image_url": "",
-      "replied_at": "2026-12-28 22:17:49",
+      "replied_at": "2026-12-28 22:19:23",
       "status": "답변 완료",
       "history": [
         {
@@ -5128,9 +5128,15 @@
           "replied_at": "2026-12-28 22:17:49",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "https://github.com/vvb2060/KeyAttestation/releases",
+          "replied_at": "2026-12-28 22:19:23",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-28 22:17:49"
+  "updated_at": "2026-12-28 22:19:23"
 }
