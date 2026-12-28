@@ -5112,9 +5112,9 @@
       ]
     },
     "261228-7JD8": {
-      "reply": "설정 -> 애플리케이션에서\nGoogle Play 와 Google Play Service 둘다 데이터 제거하신뒤에 다시 검증해보시겠어요?",
+      "reply": "play store에서",
       "image_url": "",
-      "replied_at": "2026-12-28 22:23:33",
+      "replied_at": "2026-12-28 22:33:29",
       "status": "답변 완료",
       "history": [
         {
@@ -5164,6 +5164,12 @@
           "replied_at": "2026-12-28 22:23:33",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "play store에서",
+          "replied_at": "2026-12-28 22:33:29",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     },
@@ -5200,5 +5206,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-28 22:32:24"
+  "updated_at": "2026-12-28 22:33:29"
 }
