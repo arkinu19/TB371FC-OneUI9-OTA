@@ -5690,8 +5690,8 @@
     "261229-VZY2": {
       "reply": "Nội dung bạn báo cáo đã được xử lý trong phiên bản R14.2. Xin cảm ơn!",
       "image_url": "",
-      "replied_at": "2026-12-30 04:35:17",
-      "status": "답변 완료",
+      "replied_at": "2026-12-30 04:35:26",
+      "status": "closed",
       "history": [
         {
           "reply": "Nội dung bạn báo cáo đã được xử lý trong phiên bản R14.2. Xin cảm ơn!",
@@ -5702,5 +5702,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-30 04:35:17"
+  "updated_at": "2026-12-30 04:35:26"
 }
