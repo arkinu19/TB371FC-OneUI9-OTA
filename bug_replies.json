@@ -5466,9 +5466,9 @@
       ]
     },
     "261229-NRMA": {
-      "reply": "모듈을 넣기 전에 KernelSU 커널 상태로 Play Integrity를 한 번 검사하세요. 루팅 커널만으로 결과가 달라지는지 구분하기 위해서입니다.\nZIP을 태블릿에 복사하고 KernelSU Next 관리자 → 모듈 → 설치에서 고른 뒤 재부팅하세요.\n모듈 설명이 [적용됨]으로 바뀌었는지 보고 Play Integrity를 다시 검사하세요. [적용 안 됨]이면 바로 뒤에 이유가 나옵니다.",
+      "reply": "결과가 똑같으면 다시 google play service 스토어 삭제 한 뒤 해보세요",
       "image_url": "",
-      "replied_at": "2026-12-29 19:57:38",
+      "replied_at": "2026-12-29 19:58:10",
       "status": "답변 완료",
       "history": [
         {
@@ -5560,6 +5560,12 @@
           "replied_at": "2026-12-29 19:57:38",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "결과가 똑같으면 다시 google play service 스토어 삭제 한 뒤 해보세요",
+          "replied_at": "2026-12-29 19:58:10",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     },
@@ -5578,5 +5584,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-29 19:57:38"
+  "updated_at": "2026-12-29 19:58:10"
 }
