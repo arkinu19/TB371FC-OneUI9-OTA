@@ -5138,8 +5138,8 @@
     "261228-7JD8": {
       "reply": "덕분에 문제점 찾아서 수정하고있습니다",
       "image_url": "",
-      "replied_at": "2026-12-29 00:09:27",
-      "status": "답변 완료",
+      "replied_at": "2026-12-30 04:36:03",
+      "status": "closed",
       "history": [
         {
           "reply": "Where Are you From?",
@@ -5702,5 +5702,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-30 04:35:53"
+  "updated_at": "2026-12-30 04:36:03"
 }
