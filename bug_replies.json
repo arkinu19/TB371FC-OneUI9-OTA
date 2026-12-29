@@ -5410,8 +5410,8 @@
     "261229-FMWU": {
       "reply": "넹",
       "image_url": "",
-      "replied_at": "2026-12-29 17:03:03",
-      "status": "답변 완료",
+      "replied_at": "2026-12-29 17:03:16",
+      "status": "closed",
       "history": [
         {
           "reply": "google discover 아니라",
@@ -5434,5 +5434,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-29 17:03:03"
+  "updated_at": "2026-12-29 17:03:16"
 }
