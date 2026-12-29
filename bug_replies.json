@@ -5394,14 +5394,20 @@
       ]
     },
     "261229-237Q": {
-      "reply": "Vui lòng cập nhật ROM lên phiên bản R14.1 và kernel lên phiên bản V9.",
+      "reply": "Vấn đề bạn báo cáo vẫn còn tồn tại trong phiên bản R14.1 và sẽ được khắc phục trong bản vá sắp tới. Cảm ơn bạn đã báo cáo.",
       "image_url": "",
-      "replied_at": "2026-12-29 16:43:44",
+      "replied_at": "2026-12-29 17:04:07",
       "status": "답변 완료",
       "history": [
         {
           "reply": "Vui lòng cập nhật ROM lên phiên bản R14.1 và kernel lên phiên bản V9.",
           "replied_at": "2026-12-29 16:43:44",
+          "status": "답변 완료",
+          "image_url": ""
+        },
+        {
+          "reply": "Vấn đề bạn báo cáo vẫn còn tồn tại trong phiên bản R14.1 và sẽ được khắc phục trong bản vá sắp tới. Cảm ơn bạn đã báo cáo.",
+          "replied_at": "2026-12-29 17:04:07",
           "status": "답변 완료",
           "image_url": ""
         }
@@ -5434,5 +5440,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-29 17:03:16"
+  "updated_at": "2026-12-29 17:04:07"
 }
