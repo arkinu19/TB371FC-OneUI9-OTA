@@ -1,6 +1,31 @@
 {
   "announcements": [
     {
+      "id": "r14-sleep-wake-blackscreen-notice",
+      "revision": 8,
+      "published_at": "2026-12-29",
+      "title": "R14, R14.1 업데이트 후 먹통현상 안내",
+      "body": "R14이상 버전에서 장시간 절전모드 후 다시 켜면 화면이 켜지지 않는 문제가 있습니다.\n현재 현상 확인 후 문제점을 해결하고 있습니다.\n화면이 켜지지 않을 시에는 전원 + 볼륨 하 버튼을 눌러 강제종료 후 부팅 하시기 바랍니다.",
+      "title_i18n": {
+        "ko": "R14, R14.1 업데이트 후 먹통현상 안내",
+        "en": "Notice on unresponsive black screen after R14 / R14.1 update",
+        "ja": "R14・R14.1アップデート後の画面無反応（ブラックアウト）に関するお知らせ",
+        "zh-CN": "关于 R14、R14.1 更新后黑屏无响应现象的公告",
+        "zh-TW": "關於 R14、R14.1 更新後黑畫面無回應現象的公告",
+        "vi": "Thông báo về lỗi màn hình không bật (treo máy) sau khi cập nhật R14, R14.1",
+        "ru": "Уведомление о зависании (чёрном экране) после обновления до R14 и R14.1"
+      },
+      "body_i18n": {
+        "ko": "R14이상 버전에서 장시간 절전모드 후 다시 켜면 화면이 켜지지 않는 문제가 있습니다.\n현재 현상 확인 후 문제점을 해결하고 있습니다.\n화면이 켜지지 않을 시에는 전원 + 볼륨 하 버튼을 눌러 강제종료 후 부팅 하시기 바랍니다.",
+        "en": "On R14 and later versions, there is an issue where the screen does not turn back on after being in sleep mode for an extended period.\nWe have confirmed the issue and are currently working on a fix.\nIf the screen does not turn on, please press and hold the Power + Volume Down buttons to force shut down, then boot the device again.",
+        "ja": "R14以降のバージョンにおいて、長時間のスリープモード後に再度画面を点けようとすると画面が点灯しない不具合が確認されています。\n現在、現象を確認のうえ修正作業を進めております。\n画面が点灯しない場合は、電源ボタン＋音量下ボタンを長押しして強制終了したあと、再起動してください。",
+        "zh-CN": "在 R14 及以上版本中，存在长时间休眠后再次唤醒时屏幕无法亮起的问题。\n目前我们已确认该现象并正在修复此问题。\n如果屏幕无法亮起，请按住电源键 + 音量减键强制关机后再重新开机。",
+        "zh-TW": "在 R14 及以上版本中，存在長時間休眠後再次喚醒時螢幕無法亮起的問題。\n目前我們已確認該現象並正在修復此問題。\n如果螢幕無法亮起，請按住電源鍵 + 音量減鍵強制關機後再重新開機。",
+        "vi": "Trên phiên bản R14 trở lên, đang xảy ra sự cố màn hình không bật lại sau khi ở chế độ ngủ trong thời gian dài.\nHiện chúng tôi đã xác nhận sự cố và đang tiến hành khắc phục.\nNếu màn hình không bật lên, vui lòng nhấn giữ nút Nguồn + Giảm âm lượng để tắt nguồn cưỡng bức rồi khởi động lại máy.",
+        "ru": "В версиях R14 и выше возникает проблема, при которой экран не включается после длительного пребывания в спящем режиме.\nМы подтвердили проблему и сейчас работаем над её исправлением.\nЕсли экран не включается, нажмите и удерживайте кнопку питания и кнопку уменьшения громкости для принудительного выключения, затем снова включите устройство."
+      }
+    },
+    {
       "id": "r14-selinux-hotfix-notice",
       "revision": 7,
       "published_at": "2026-12-28",
