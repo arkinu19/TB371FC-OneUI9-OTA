@@ -5454,8 +5454,8 @@
     "261229-PW3Y": {
       "reply": "설정 -> 애플리케이션에서\nGoogle Play 와 Google Play Service 둘다 데이터 제거하신뒤에 재부팅 후 다시 검증해보시겠어요?",
       "image_url": "",
-      "replied_at": "2026-12-29 18:33:00",
-      "status": "답변 완료",
+      "replied_at": "2026-12-30 04:34:48",
+      "status": "closed",
       "history": [
         {
           "reply": "설정 -> 애플리케이션에서\nGoogle Play 와 Google Play Service 둘다 데이터 제거하신뒤에 재부팅 후 다시 검증해보시겠어요?",
@@ -5688,5 +5688,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-30 04:33:05"
+  "updated_at": "2026-12-30 04:34:48"
 }
