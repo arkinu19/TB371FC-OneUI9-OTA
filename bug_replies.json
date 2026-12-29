@@ -5466,9 +5466,9 @@
       ]
     },
     "261229-NRMA": {
-      "reply": "루팅커널 쓰시나요?",
+      "reply": "커널 변경으로 KSU 커널 설치랑 KernelSu-Next apk 설치해보시겠어요?",
       "image_url": "",
-      "replied_at": "2026-12-29 19:52:28",
+      "replied_at": "2026-12-29 19:54:11",
       "status": "답변 완료",
       "history": [
         {
@@ -5542,9 +5542,15 @@
           "replied_at": "2026-12-29 19:52:28",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "커널 변경으로 KSU 커널 설치랑 KernelSu-Next apk 설치해보시겠어요?",
+          "replied_at": "2026-12-29 19:54:11",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-29 19:52:28"
+  "updated_at": "2026-12-29 19:54:11"
 }
