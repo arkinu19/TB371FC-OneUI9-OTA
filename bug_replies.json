@@ -5392,7 +5392,21 @@
           "image_url": ""
         }
       ]
+    },
+    "261229-237Q": {
+      "reply": "Vui lòng cập nhật ROM lên phiên bản R14.1 và kernel lên phiên bản V9.",
+      "image_url": "",
+      "replied_at": "2026-12-29 16:43:44",
+      "status": "답변 완료",
+      "history": [
+        {
+          "reply": "Vui lòng cập nhật ROM lên phiên bản R14.1 và kernel lên phiên bản V9.",
+          "replied_at": "2026-12-29 16:43:44",
+          "status": "답변 완료",
+          "image_url": ""
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-29 16:31:18"
+  "updated_at": "2026-12-29 16:43:44"
 }
