@@ -5466,9 +5466,9 @@
       ]
     },
     "261229-NRMA": {
-      "reply": "결과가 똑같으면 다시 google play service 스토어 삭제 한 뒤 해보세요",
+      "reply": "key attestation 화면도 다시 캡쳐 부탁드립니다",
       "image_url": "",
-      "replied_at": "2026-12-29 19:58:10",
+      "replied_at": "2026-12-29 19:58:21",
       "status": "답변 완료",
       "history": [
         {
@@ -5566,6 +5566,12 @@
           "replied_at": "2026-12-29 19:58:10",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "key attestation 화면도 다시 캡쳐 부탁드립니다",
+          "replied_at": "2026-12-29 19:58:21",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     },
@@ -5584,5 +5590,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-29 19:58:10"
+  "updated_at": "2026-12-29 19:58:21"
 }
