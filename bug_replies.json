@@ -5406,7 +5406,21 @@
           "image_url": ""
         }
       ]
+    },
+    "261229-FMWU": {
+      "reply": "google discover 아니라",
+      "image_url": "",
+      "replied_at": "2026-12-29 17:01:55",
+      "status": "답변 완료",
+      "history": [
+        {
+          "reply": "google discover 아니라",
+          "replied_at": "2026-12-29 17:01:55",
+          "status": "답변 완료",
+          "image_url": ""
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-29 16:43:44"
+  "updated_at": "2026-12-29 17:01:55"
 }
