@@ -5672,7 +5672,21 @@
           "image_url": ""
         }
       ]
+    },
+    "261229-D8J8": {
+      "reply": "I'll address this issue in the next update. Thank you for your report.",
+      "image_url": "",
+      "replied_at": "2026-12-30 04:32:33",
+      "status": "답변 완료",
+      "history": [
+        {
+          "reply": "I'll address this issue in the next update. Thank you for your report.",
+          "replied_at": "2026-12-30 04:32:33",
+          "status": "답변 완료",
+          "image_url": ""
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-30 00:37:19"
+  "updated_at": "2026-12-30 04:32:33"
 }
