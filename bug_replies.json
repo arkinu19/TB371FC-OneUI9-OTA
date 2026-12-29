@@ -5468,8 +5468,8 @@
     "261229-NRMA": {
       "reply": "key attestation 화면도 다시 캡쳐 부탁드립니다",
       "image_url": "",
-      "replied_at": "2026-12-29 19:58:21",
-      "status": "답변 완료",
+      "replied_at": "2026-12-29 23:20:09",
+      "status": "closed",
       "history": [
         {
           "reply": "네 업데이트 및 커널 업데이트 후",
@@ -5640,5 +5640,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-29 21:04:42"
+  "updated_at": "2026-12-29 23:20:09"
 }
