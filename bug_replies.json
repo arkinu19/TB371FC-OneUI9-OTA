@@ -5702,9 +5702,9 @@
       ]
     },
     "261230-YK4P": {
-      "reply": "Yes, I'd appreciate your patience while waiting for the V11 kernel update, which will address this issue.",
+      "reply": "Yes, those issues will also be addressed in the V11 kernel update.",
       "image_url": "",
-      "replied_at": "2026-12-30 20:51:24",
+      "replied_at": "2026-12-30 20:54:41",
       "status": "답변 완료",
       "history": [
         {
@@ -5724,9 +5724,15 @@
           "replied_at": "2026-12-30 20:51:24",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "Yes, those issues will also be addressed in the V11 kernel update.",
+          "replied_at": "2026-12-30 20:54:41",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-30 20:51:24"
+  "updated_at": "2026-12-30 20:54:41"
 }
