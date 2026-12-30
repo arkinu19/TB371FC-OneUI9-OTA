@@ -5700,7 +5700,21 @@
           "image_url": ""
         }
       ]
+    },
+    "261230-YK4P": {
+      "reply": "Thanks for the screenshot. Please keep your tablet plugged in. Until the app verifies the kernel status, don't restart, power off, or try another installation.\n\n1. Open the OTA app and tap \"Finish kernel update\" if it says \"Check kernel status · Restart or restore\". If you don't see that option, go to Kernel settings → Change kernel → Advanced manual family selection and tap \"Check again\" if available. Don't select a kernel there.\n\n2. Follow the result shown in the app.\n• \"Written and verified\" — Tap \"Restart now\" in the app. You can skip step 3.\n• \"The operation did not complete\" — Don't restart. Tap \"Revert to previous kernel\" and wait for the app to confirm the restore.\n• If you can't check the status or the result is unclear, stop here and reply with the exact message.\n\n3. Only if the app confirms that the hold has been lifted or the original kernel was restored, and you're still on V8 #93, open Update settings → Force reinstall and select R14.2 v39. This can repair a missing installation record. It keeps your personal files and kernel but removes individual patches and restarts the tablet. After the restart, unlock the tablet, wait at least two minutes, then try V10 #109 again.\n\nPlease reply and let us know whether it worked and which kernel build you see. No new log is needed.\n\nPlease don't worry about sending the log by mistake. Your report was marked anonymous. The log does include a support ID and app activity. We've deleted the temporary copies used for troubleshooting. The original attachment is still in this ticket.",
+      "image_url": "",
+      "replied_at": "2026-12-30 19:14:32",
+      "status": "답변 완료",
+      "history": [
+        {
+          "reply": "Thanks for the screenshot. Please keep your tablet plugged in. Until the app verifies the kernel status, don't restart, power off, or try another installation.\n\n1. Open the OTA app and tap \"Finish kernel update\" if it says \"Check kernel status · Restart or restore\". If you don't see that option, go to Kernel settings → Change kernel → Advanced manual family selection and tap \"Check again\" if available. Don't select a kernel there.\n\n2. Follow the result shown in the app.\n• \"Written and verified\" — Tap \"Restart now\" in the app. You can skip step 3.\n• \"The operation did not complete\" — Don't restart. Tap \"Revert to previous kernel\" and wait for the app to confirm the restore.\n• If you can't check the status or the result is unclear, stop here and reply with the exact message.\n\n3. Only if the app confirms that the hold has been lifted or the original kernel was restored, and you're still on V8 #93, open Update settings → Force reinstall and select R14.2 v39. This can repair a missing installation record. It keeps your personal files and kernel but removes individual patches and restarts the tablet. After the restart, unlock the tablet, wait at least two minutes, then try V10 #109 again.\n\nPlease reply and let us know whether it worked and which kernel build you see. No new log is needed.\n\nPlease don't worry about sending the log by mistake. Your report was marked anonymous. The log does include a support ID and app activity. We've deleted the temporary copies used for troubleshooting. The original attachment is still in this ticket.",
+          "replied_at": "2026-12-30 19:14:32",
+          "status": "답변 완료",
+          "image_url": ""
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-30 04:36:12"
+  "updated_at": "2026-12-30 19:14:32"
 }
