@@ -5708,9 +5708,9 @@
       ]
     },
     "261230-YK4P": {
-      "reply": "Yes, those issues will also be addressed in the V11 kernel update.",
+      "reply": "The R15 update will be released soon. Please give it a try and share your feedback. Thank you!",
       "image_url": "",
-      "replied_at": "2026-12-30 20:54:41",
+      "replied_at": "2026-12-31 23:33:30",
       "status": "답변 완료",
       "history": [
         {
@@ -5734,6 +5734,12 @@
         {
           "reply": "Yes, those issues will also be addressed in the V11 kernel update.",
           "replied_at": "2026-12-30 20:54:41",
+          "status": "답변 완료",
+          "image_url": ""
+        },
+        {
+          "reply": "The R15 update will be released soon. Please give it a try and share your feedback. Thank you!",
+          "replied_at": "2026-12-31 23:33:30",
           "status": "답변 완료",
           "image_url": ""
         }
@@ -5964,5 +5970,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-31 23:33:27"
+  "updated_at": "2026-12-31 23:33:30"
 }
