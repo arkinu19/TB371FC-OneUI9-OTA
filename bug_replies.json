@@ -5832,9 +5832,9 @@
       ]
     },
     "261231-HKUW": {
-      "reply": "Please provide a screenshot showing the issue and let me know which system language you are using.",
+      "reply": "Please attach a screenshot showing the issue.\n\nThe OTA app in R12 has a known issue, so you need to perform a forced update using the PC Flash tool.\n\nIf Korean and English are still mixed in the software update section after performing the forced update, please attach a screenshot of the affected screen. Thank you.",
       "image_url": "",
-      "replied_at": "2026-12-31 19:47:36",
+      "replied_at": "2026-12-31 19:52:40",
       "status": "답변 완료",
       "history": [
         {
@@ -5842,9 +5842,15 @@
           "replied_at": "2026-12-31 19:47:36",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "Please attach a screenshot showing the issue.\n\nThe OTA app in R12 has a known issue, so you need to perform a forced update using the PC Flash tool.\n\nIf Korean and English are still mixed in the software update section after performing the forced update, please attach a screenshot of the affected screen. Thank you.",
+          "replied_at": "2026-12-31 19:52:40",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-31 19:47:36"
+  "updated_at": "2026-12-31 19:52:40"
 }
