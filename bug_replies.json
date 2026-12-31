@@ -5830,7 +5830,21 @@
           "image_url": ""
         }
       ]
+    },
+    "261231-HKUW": {
+      "reply": "Please provide a screenshot showing the issue and let me know which system language you are using.",
+      "image_url": "",
+      "replied_at": "2026-12-31 19:47:36",
+      "status": "답변 완료",
+      "history": [
+        {
+          "reply": "Please provide a screenshot showing the issue and let me know which system language you are using.",
+          "replied_at": "2026-12-31 19:47:36",
+          "status": "답변 완료",
+          "image_url": ""
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-31 16:55:05"
+  "updated_at": "2026-12-31 19:47:36"
 }
