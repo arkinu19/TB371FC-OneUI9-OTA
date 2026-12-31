@@ -5832,9 +5832,9 @@
       ]
     },
     "261231-HKUW": {
-      "reply": "Please attach a screenshot showing the issue.\n\nThe OTA app in R12 has a known issue, so you need to perform a forced update using the PC Flash tool.\n\nIf Korean and English are still mixed in the software update section after performing the forced update, please attach a screenshot of the affected screen. Thank you.",
+      "reply": "Будь ласка, прикріпіть скриншот екрана, на якому виникає проблема.\n\nУ версії R12 є проблема з додатком OTA, тому необхідно виконати примусове оновлення (Force Update) за допомогою утиліти Flash на ПК.\n\nЯкщо після примусового оновлення в розділі оновлення програмного забезпечення все ще одночасно відображаються корейська та англійська мови, будь ласка, прикріпіть скриншот відповідного екрана.\n\nДякую!",
       "image_url": "",
-      "replied_at": "2026-12-31 19:52:40",
+      "replied_at": "2026-12-31 19:52:53",
       "status": "답변 완료",
       "history": [
         {
@@ -5848,9 +5848,15 @@
           "replied_at": "2026-12-31 19:52:40",
           "status": "답변 완료",
           "image_url": ""
+        },
+        {
+          "reply": "Будь ласка, прикріпіть скриншот екрана, на якому виникає проблема.\n\nУ версії R12 є проблема з додатком OTA, тому необхідно виконати примусове оновлення (Force Update) за допомогою утиліти Flash на ПК.\n\nЯкщо після примусового оновлення в розділі оновлення програмного забезпечення все ще одночасно відображаються корейська та англійська мови, будь ласка, прикріпіть скриншот відповідного екрана.\n\nДякую!",
+          "replied_at": "2026-12-31 19:52:53",
+          "status": "답변 완료",
+          "image_url": ""
         }
       ]
     }
   },
-  "updated_at": "2026-12-31 19:52:40"
+  "updated_at": "2026-12-31 19:52:53"
 }
