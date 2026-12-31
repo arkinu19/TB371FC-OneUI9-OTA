@@ -5674,14 +5674,20 @@
       ]
     },
     "261229-D8J8": {
-      "reply": "I'll address this issue in the next update. Thank you for your report.",
+      "reply": "The R15 update will be released soon. Please give it a try and share your feedback. Thank you!",
       "image_url": "",
-      "replied_at": "2026-12-30 04:32:33",
+      "replied_at": "2026-12-31 23:33:27",
       "status": "답변 완료",
       "history": [
         {
           "reply": "I'll address this issue in the next update. Thank you for your report.",
           "replied_at": "2026-12-30 04:32:33",
+          "status": "답변 완료",
+          "image_url": ""
+        },
+        {
+          "reply": "The R15 update will be released soon. Please give it a try and share your feedback. Thank you!",
+          "replied_at": "2026-12-31 23:33:27",
           "status": "답변 완료",
           "image_url": ""
         }
@@ -5958,5 +5964,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-31 23:33:07"
+  "updated_at": "2026-12-31 23:33:27"
 }
