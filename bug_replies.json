@@ -6020,8 +6020,8 @@
     "270101-6JC8": {
       "reply": "Please perform a fresh installation of the R14.2 ROM using the PC Flash tool.",
       "image_url": "",
-      "replied_at": "2027-01-01 09:16:53",
-      "status": "답변 완료",
+      "replied_at": "2027-01-01 13:12:15",
+      "status": "closed",
       "history": [
         {
           "reply": "Please perform a fresh installation of the R14.2 ROM using the PC Flash tool.",
@@ -6032,5 +6032,5 @@
       ]
     }
   },
-  "updated_at": "2027-01-01 11:09:17"
+  "updated_at": "2027-01-01 13:12:15"
 }
