@@ -5680,9 +5680,9 @@
       ]
     },
     "261229-D8J8": {
-      "reply": "The R15 update will be released soon. Please give it a try and share your feedback. Thank you!",
+      "reply": "Thank you for confirming. Happy New Year!",
       "image_url": "",
-      "replied_at": "2026-12-31 23:33:27",
+      "replied_at": "2027-01-01 11:06:55",
       "status": "답변 완료",
       "history": [
         {
@@ -5694,6 +5694,12 @@
         {
           "reply": "The R15 update will be released soon. Please give it a try and share your feedback. Thank you!",
           "replied_at": "2026-12-31 23:33:27",
+          "status": "답변 완료",
+          "image_url": ""
+        },
+        {
+          "reply": "Thank you for confirming. Happy New Year!",
+          "replied_at": "2027-01-01 11:06:55",
           "status": "답변 완료",
           "image_url": ""
         }
@@ -6014,5 +6020,5 @@
       ]
     }
   },
-  "updated_at": "2027-01-01 10:18:50"
+  "updated_at": "2027-01-01 11:06:55"
 }
