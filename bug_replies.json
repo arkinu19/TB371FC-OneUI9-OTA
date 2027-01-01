@@ -5682,8 +5682,8 @@
     "261229-D8J8": {
       "reply": "Thank you for confirming. Happy New Year!",
       "image_url": "",
-      "replied_at": "2027-01-01 11:06:55",
-      "status": "답변 완료",
+      "replied_at": "2027-01-01 11:07:02",
+      "status": "closed",
       "history": [
         {
           "reply": "I'll address this issue in the next update. Thank you for your report.",
@@ -6020,5 +6020,5 @@
       ]
     }
   },
-  "updated_at": "2027-01-01 11:06:55"
+  "updated_at": "2027-01-01 11:07:02"
 }
