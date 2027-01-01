@@ -5888,8 +5888,8 @@
     "261231-HKUW": {
       "reply": "Так, наразі у версіях R12–R12.2 оновлення через OTA неможливе.",
       "image_url": "",
-      "replied_at": "2026-12-31 19:55:28",
-      "status": "답변 완료",
+      "replied_at": "2027-01-01 11:09:17",
+      "status": "closed",
       "history": [
         {
           "reply": "Please provide a screenshot showing the issue and let me know which system language you are using.",
@@ -6032,5 +6032,5 @@
       ]
     }
   },
-  "updated_at": "2027-01-01 11:08:48"
+  "updated_at": "2027-01-01 11:09:17"
 }
