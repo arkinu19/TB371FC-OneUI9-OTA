@@ -6240,7 +6240,21 @@
           "image_url": ""
         }
       ]
+    },
+    "270102-M84R": {
+      "reply": "Did you use a USB-C to USB-C cable or a USB-C to HDMI cable?",
+      "image_url": "",
+      "replied_at": "2027-01-02 14:41:11",
+      "status": "답변 완료",
+      "history": [
+        {
+          "reply": "Did you use a USB-C to USB-C cable or a USB-C to HDMI cable?",
+          "replied_at": "2027-01-02 14:41:11",
+          "status": "답변 완료",
+          "image_url": ""
+        }
+      ]
     }
   },
-  "updated_at": "2027-01-02 14:40:14"
+  "updated_at": "2027-01-02 14:41:11"
 }
