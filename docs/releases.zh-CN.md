@@ -1,4 +1,4 @@
-[한국어](releases.md) · [English](releases.en.md) · [日本語](releases.ja.md) · **[简体中文](releases.zh-CN.md)** · [繁體中文](releases.zh-TW.md) · [Tiếng Việt](releases.vi.md) · [Русский](releases.ru.md)
+[한국어](releases.md) · [English](releases.en.md) · [日本語](releases.ja.md) · **[简体中文](releases.zh-CN.md)** · [繁體中文](releases.zh-TW.md) · [Tiếng Việt](releases.vi.md) · [Русский](releases.ru.md) · [Українська](releases.uk.md)
 
 # TB371FC · OTA 更新日志
 

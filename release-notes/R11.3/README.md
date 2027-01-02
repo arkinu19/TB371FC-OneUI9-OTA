@@ -7,6 +7,7 @@
 - [繁體中文（台灣）](./zh-TW.md)
 - [Tiếng Việt](./vi.md)
 - [Русский](./ru.md)
+- [Українська](./uk.md)
 
 **TB371FC_OneUI9.0_R11.3_v31_OTA.zip** (93,645,721 bytes)  
 SHA-256  

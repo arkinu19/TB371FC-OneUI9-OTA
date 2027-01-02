@@ -7,6 +7,7 @@
 - [繁體中文（台灣）](./zh-TW.md)
 - [Tiếng Việt](./vi.md)
 - [Русский](./ru.md)
+- [Українська](./uk.md)
 
 **TB371FC_OneUI9.0_R11_v28_OTA.zip**  
 SHA-256  
