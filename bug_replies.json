@@ -6242,14 +6242,20 @@
       ]
     },
     "270102-M84R": {
-      "reply": "Did you use a USB-C to USB-C cable or a USB-C to HDMI cable?",
+      "reply": "I have confirmed that both USB-C to USB-C and USB-C to HDMI cables work correctly with monitors up to 2K resolution.\n\nPlease attach the device logs, and I will get back to you after analyzing them.",
       "image_url": "",
-      "replied_at": "2027-01-02 14:41:11",
+      "replied_at": "2027-01-02 14:43:36",
       "status": "답변 완료",
       "history": [
         {
           "reply": "Did you use a USB-C to USB-C cable or a USB-C to HDMI cable?",
           "replied_at": "2027-01-02 14:41:11",
+          "status": "답변 완료",
+          "image_url": ""
+        },
+        {
+          "reply": "I have confirmed that both USB-C to USB-C and USB-C to HDMI cables work correctly with monitors up to 2K resolution.\n\nPlease attach the device logs, and I will get back to you after analyzing them.",
+          "replied_at": "2027-01-02 14:43:36",
           "status": "답변 완료",
           "image_url": ""
         }
@@ -6284,5 +6290,5 @@
       ]
     }
   },
-  "updated_at": "2027-01-02 14:42:28"
+  "updated_at": "2027-01-02 14:43:36"
 }
